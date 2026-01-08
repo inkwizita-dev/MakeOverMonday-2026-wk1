@@ -1,0 +1,1093 @@
+﻿City (Rollercoasters!Drop!Bar!Paths),Country (Rollercoasters!Drop!Bar!Paths),Metric,Name (Rollercoasters!Drop!Bar!Paths),Path I,path_order,segment,Sort Path,Geometry_Path Point,Lat,Lon,MetricValue,t
+Jackson,USA,Drop ft,Kingda Ka,1,1,curve,True,Point,39.7765048,-74.8623849,418,0
+Jackson,USA,Drop ft,Kingda Ka,2,2,curve,True,Point,38.929360736,-76.220229006,418,0.034482759
+Jackson,USA,Drop ft,Kingda Ka,3,3,curve,True,Point,37.979299775,-77.570828314,418,0.068965517
+Jackson,USA,Drop ft,Kingda Ka,4,4,curve,True,Point,36.931952715,-78.911090741,418,0.103448276
+Jackson,USA,Drop ft,Kingda Ka,5,5,curve,True,Point,35.792950352,-80.237924202,418,0.137931034
+Jackson,USA,Drop ft,Kingda Ka,6,6,curve,True,Point,34.567923485,-81.548236612,418,0.172413793
+Jackson,USA,Drop ft,Kingda Ka,7,7,curve,True,Point,33.262502909,-82.838935887,418,0.206896552
+Jackson,USA,Drop ft,Kingda Ka,8,8,curve,True,Point,31.882319423,-84.106929944,418,0.241379310
+Jackson,USA,Drop ft,Kingda Ka,9,9,curve,True,Point,30.433003823,-85.349126696,418,0.275862069
+Jackson,USA,Drop ft,Kingda Ka,10,10,curve,True,Point,28.920186907,-86.562434061,418,0.310344828
+Jackson,USA,Drop ft,Kingda Ka,11,11,curve,True,Point,27.349499473,-87.743759954,418,0.344827586
+Jackson,USA,Drop ft,Kingda Ka,12,12,curve,True,Point,25.726572317,-88.890012290,418,0.379310345
+Jackson,USA,Drop ft,Kingda Ka,13,13,curve,True,Point,24.057036236,-89.998098985,418,0.413793103
+Jackson,USA,Drop ft,Kingda Ka,14,14,curve,True,Point,22.346522029,-91.064927955,418,0.448275862
+Jackson,USA,Drop ft,Kingda Ka,15,15,curve,True,Point,20.600660492,-92.087407115,418,0.482758621
+Jackson,USA,Drop ft,Kingda Ka,16,16,curve,True,Point,18.825082422,-93.062444381,418,0.517241379
+Jackson,USA,Drop ft,Kingda Ka,17,17,curve,True,Point,17.025418617,-93.986947669,418,0.551724138
+Jackson,USA,Drop ft,Kingda Ka,18,18,curve,True,Point,15.207299874,-94.857824894,418,0.586206897
+Jackson,USA,Drop ft,Kingda Ka,19,19,curve,True,Point,13.376356991,-95.671983972,418,0.620689655
+Jackson,USA,Drop ft,Kingda Ka,20,20,curve,True,Point,11.538220764,-96.426332819,418,0.655172414
+Jackson,USA,Drop ft,Kingda Ka,21,21,curve,True,Point,9.698521990,-97.117779350,418,0.689655172
+Jackson,USA,Drop ft,Kingda Ka,22,22,curve,True,Point,7.862891468,-97.743231480,418,0.724137931
+Jackson,USA,Drop ft,Kingda Ka,23,23,curve,True,Point,6.036959994,-98.299597127,418,0.758620690
+Jackson,USA,Drop ft,Kingda Ka,24,24,curve,True,Point,4.226358366,-98.783784204,418,0.793103448
+Jackson,USA,Drop ft,Kingda Ka,25,25,curve,True,Point,2.436717381,-99.192700628,418,0.827586207
+Jackson,USA,Drop ft,Kingda Ka,26,26,curve,True,Point,0.673667835,-99.523254315,418,0.862068966
+Jackson,USA,Drop ft,Kingda Ka,27,27,curve,True,Point,-1.057159473,-99.772353180,418,0.896551724
+Jackson,USA,Drop ft,Kingda Ka,28,28,curve,True,Point,-2.750133746,-99.936905139,418,0.931034483
+Jackson,USA,Drop ft,Kingda Ka,29,29,curve,True,Point,-4.399624188,-100.013818107,418,0.965517241
+Jackson,USA,Drop ft,Kingda Ka,30,30,curve,True,Point,-6,-100,418,1
+Jackson,USA,Drop ft,Kingda Ka,,31,drop,True,Point,-6,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,32,drop,True,Point,-10.909090909,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,33,drop,True,Point,-15.818181818,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,34,drop,True,Point,-20.727272727,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,35,drop,True,Point,-25.636363636,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,36,drop,True,Point,-30.545454545,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,37,drop,True,Point,-35.454545455,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,38,drop,True,Point,-40.363636364,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,39,drop,True,Point,-45.272727273,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,40,drop,True,Point,-50.181818182,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,41,drop,True,Point,-55.090909091,-100,418,
+Jackson,USA,Drop ft,Kingda Ka,,42,drop,True,Point,-60,-100,418,
+Sandusky,USA,Drop ft,Top Thrill Dragster,1,1,curve,True,Point,41.2951563,-83.1555438,400,0
+Sandusky,USA,Drop ft,Top Thrill Dragster,2,2,curve,True,Point,40.043449481,-83.886702747,400,0.034482759
+Sandusky,USA,Drop ft,Top Thrill Dragster,3,3,curve,True,Point,38.712301351,-84.568650857,400,0.068965517
+Sandusky,USA,Drop ft,Top Thrill Dragster,4,4,curve,True,Point,37.307529510,-85.201284256,400,0.103448276
+Sandusky,USA,Drop ft,Top Thrill Dragster,5,5,curve,True,Point,35.834951560,-85.784499072,400,0.137931034
+Sandusky,USA,Drop ft,Top Thrill Dragster,6,6,curve,True,Point,34.300385102,-86.318191430,400,0.172413793
+Sandusky,USA,Drop ft,Top Thrill Dragster,7,7,curve,True,Point,32.709647737,-86.802257458,400,0.206896552
+Sandusky,USA,Drop ft,Top Thrill Dragster,8,8,curve,True,Point,31.068557065,-87.236593282,400,0.241379310
+Sandusky,USA,Drop ft,Top Thrill Dragster,9,9,curve,True,Point,29.382930687,-87.621095028,400,0.275862069
+Sandusky,USA,Drop ft,Top Thrill Dragster,10,10,curve,True,Point,27.658586205,-87.955658823,400,0.310344828
+Sandusky,USA,Drop ft,Top Thrill Dragster,11,11,curve,True,Point,25.901341219,-88.240180795,400,0.344827586
+Sandusky,USA,Drop ft,Top Thrill Dragster,12,12,curve,True,Point,24.117013330,-88.474557068,400,0.379310345
+Sandusky,USA,Drop ft,Top Thrill Dragster,13,13,curve,True,Point,22.311420139,-88.658683770,400,0.413793103
+Sandusky,USA,Drop ft,Top Thrill Dragster,14,14,curve,True,Point,20.490379247,-88.792457028,400,0.448275862
+Sandusky,USA,Drop ft,Top Thrill Dragster,15,15,curve,True,Point,18.659708256,-88.875772968,400,0.482758621
+Sandusky,USA,Drop ft,Top Thrill Dragster,16,16,curve,True,Point,16.825224765,-88.908527717,400,0.517241379
+Sandusky,USA,Drop ft,Top Thrill Dragster,17,17,curve,True,Point,14.992746376,-88.890617401,400,0.551724138
+Sandusky,USA,Drop ft,Top Thrill Dragster,18,18,curve,True,Point,13.168090689,-88.821938147,400,0.586206897
+Sandusky,USA,Drop ft,Top Thrill Dragster,19,19,curve,True,Point,11.357075306,-88.702386081,400,0.620689655
+Sandusky,USA,Drop ft,Top Thrill Dragster,20,20,curve,True,Point,9.565517828,-88.531857330,400,0.655172414
+Sandusky,USA,Drop ft,Top Thrill Dragster,21,21,curve,True,Point,7.799235856,-88.310248021,400,0.689655172
+Sandusky,USA,Drop ft,Top Thrill Dragster,22,22,curve,True,Point,6.064046989,-88.037454280,400,0.724137931
+Sandusky,USA,Drop ft,Top Thrill Dragster,23,23,curve,True,Point,4.365768830,-87.713372234,400,0.758620690
+Sandusky,USA,Drop ft,Top Thrill Dragster,24,24,curve,True,Point,2.710218979,-87.337898010,400,0.793103448
+Sandusky,USA,Drop ft,Top Thrill Dragster,25,25,curve,True,Point,1.103215038,-86.910927733,400,0.827586207
+Sandusky,USA,Drop ft,Top Thrill Dragster,26,26,curve,True,Point,-0.449425394,-86.432357531,400,0.862068966
+Sandusky,USA,Drop ft,Top Thrill Dragster,27,27,curve,True,Point,-1.941884714,-85.902083530,400,0.896551724
+Sandusky,USA,Drop ft,Top Thrill Dragster,28,28,curve,True,Point,-3.368345323,-85.320001857,400,0.931034483
+Sandusky,USA,Drop ft,Top Thrill Dragster,29,29,curve,True,Point,-4.722989618,-84.686008638,400,0.965517241
+Sandusky,USA,Drop ft,Top Thrill Dragster,30,30,curve,True,Point,-6,-84,400,1
+Sandusky,USA,Drop ft,Top Thrill Dragster,,31,drop,True,Point,-6,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,32,drop,True,Point,-10.909090909,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,33,drop,True,Point,-15.818181818,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,34,drop,True,Point,-20.727272727,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,35,drop,True,Point,-25.636363636,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,36,drop,True,Point,-30.545454545,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,37,drop,True,Point,-35.454545455,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,38,drop,True,Point,-40.363636364,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,39,drop,True,Point,-45.272727273,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,40,drop,True,Point,-50.181818182,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,41,drop,True,Point,-55.090909091,-84,400,
+Sandusky,USA,Drop ft,Top Thrill Dragster,,42,drop,True,Point,-60,-84,400,
+Salou,Spain,Drop ft,Red Force,1,1,curve,True,Point,41.0768193,1.1440411,345,0
+Salou,Spain,Drop ft,Red Force,2,2,curve,True,Point,40.854224951,-1.409724309,345,0.034482759
+Salou,Spain,Drop ft,Red Force,3,3,curve,True,Point,40.479460745,-4.027929781,345,0.068965517
+Salou,Spain,Drop ft,Red Force,4,4,curve,True,Point,39.958317426,-6.702070164,345,0.103448276
+Salou,Spain,Drop ft,Red Force,5,5,curve,True,Point,39.296585737,-9.423640308,345,0.137931034
+Salou,Spain,Drop ft,Red Force,6,6,curve,True,Point,38.500056424,-12.184135062,345,0.172413793
+Salou,Spain,Drop ft,Red Force,7,7,curve,True,Point,37.574520229,-14.975049275,345,0.206896552
+Salou,Spain,Drop ft,Red Force,8,8,curve,True,Point,36.525767897,-17.787877796,345,0.241379310
+Salou,Spain,Drop ft,Red Force,9,9,curve,True,Point,35.359590172,-20.614115475,345,0.275862069
+Salou,Spain,Drop ft,Red Force,10,10,curve,True,Point,34.081777798,-23.445257161,345,0.310344828
+Salou,Spain,Drop ft,Red Force,11,11,curve,True,Point,32.698121520,-26.272797702,345,0.344827586
+Salou,Spain,Drop ft,Red Force,12,12,curve,True,Point,31.214412081,-29.088231948,345,0.379310345
+Salou,Spain,Drop ft,Red Force,13,13,curve,True,Point,29.636440226,-31.883054748,345,0.413793103
+Salou,Spain,Drop ft,Red Force,14,14,curve,True,Point,27.969996698,-34.648760952,345,0.448275862
+Salou,Spain,Drop ft,Red Force,15,15,curve,True,Point,26.220872242,-37.376845408,345,0.482758621
+Salou,Spain,Drop ft,Red Force,16,16,curve,True,Point,24.394857602,-40.058802966,345,0.517241379
+Salou,Spain,Drop ft,Red Force,17,17,curve,True,Point,22.497743522,-42.686128475,345,0.551724138
+Salou,Spain,Drop ft,Red Force,18,18,curve,True,Point,20.535320746,-45.250316784,345,0.586206897
+Salou,Spain,Drop ft,Red Force,19,19,curve,True,Point,18.513380018,-47.742862742,345,0.620689655
+Salou,Spain,Drop ft,Red Force,20,20,curve,True,Point,16.437712082,-50.155261199,345,0.655172414
+Salou,Spain,Drop ft,Red Force,21,21,curve,True,Point,14.314107683,-52.479007003,345,0.689655172
+Salou,Spain,Drop ft,Red Force,22,22,curve,True,Point,12.148357564,-54.705595004,345,0.724137931
+Salou,Spain,Drop ft,Red Force,23,23,curve,True,Point,9.946252469,-56.826520051,345,0.758620690
+Salou,Spain,Drop ft,Red Force,24,24,curve,True,Point,7.713583143,-58.833276993,345,0.793103448
+Salou,Spain,Drop ft,Red Force,25,25,curve,True,Point,5.456140330,-60.717360680,345,0.827586207
+Salou,Spain,Drop ft,Red Force,26,26,curve,True,Point,3.179714774,-62.470265960,345,0.862068966
+Salou,Spain,Drop ft,Red Force,27,27,curve,True,Point,0.890097219,-64.083487683,345,0.896551724
+Salou,Spain,Drop ft,Red Force,28,28,curve,True,Point,-1.406921591,-65.548520698,345,0.931034483
+Salou,Spain,Drop ft,Red Force,29,29,curve,True,Point,-3.705550912,-66.856859854,345,0.965517241
+Salou,Spain,Drop ft,Red Force,30,30,curve,True,Point,-6,-68,345,1
+Salou,Spain,Drop ft,Red Force,,31,drop,True,Point,-6,-68,345,
+Salou,Spain,Drop ft,Red Force,,32,drop,True,Point,-10.909090909,-68,345,
+Salou,Spain,Drop ft,Red Force,,33,drop,True,Point,-15.818181818,-68,345,
+Salou,Spain,Drop ft,Red Force,,34,drop,True,Point,-20.727272727,-68,345,
+Salou,Spain,Drop ft,Red Force,,35,drop,True,Point,-25.636363636,-68,345,
+Salou,Spain,Drop ft,Red Force,,36,drop,True,Point,-30.545454545,-68,345,
+Salou,Spain,Drop ft,Red Force,,37,drop,True,Point,-35.454545455,-68,345,
+Salou,Spain,Drop ft,Red Force,,38,drop,True,Point,-40.363636364,-68,345,
+Salou,Spain,Drop ft,Red Force,,39,drop,True,Point,-45.272727273,-68,345,
+Salou,Spain,Drop ft,Red Force,,40,drop,True,Point,-50.181818182,-68,345,
+Salou,Spain,Drop ft,Red Force,,41,drop,True,Point,-55.090909091,-68,345,
+Salou,Spain,Drop ft,Red Force,,42,drop,True,Point,-60,-68,345,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,1,1,curve,True,Point,34.4131941,-118.559849,328,0
+Valencia,USA,Drop ft,Superman: Escape from Krypton,2,2,curve,True,Point,34.330024075,-116.175003263,328,0.034482759
+Valencia,USA,Drop ft,Superman: Escape from Krypton,3,3,curve,True,Point,34.108515192,-113.722877625,328,0.068965517
+Valencia,USA,Drop ft,Superman: Escape from Krypton,4,4,curve,True,Point,33.753638527,-111.211659364,328,0.103448276
+Valencia,USA,Drop ft,Superman: Escape from Krypton,5,5,curve,True,Point,33.270365156,-108.649535760,328,0.137931034
+Valencia,USA,Drop ft,Superman: Escape from Krypton,6,6,curve,True,Point,32.663666156,-106.044694091,328,0.172413793
+Valencia,USA,Drop ft,Superman: Escape from Krypton,7,7,curve,True,Point,31.938512603,-103.405321636,328,0.206896552
+Valencia,USA,Drop ft,Superman: Escape from Krypton,8,8,curve,True,Point,31.099875574,-100.739605675,328,0.241379310
+Valencia,USA,Drop ft,Superman: Escape from Krypton,9,9,curve,True,Point,30.152726144,-98.055733486,328,0.275862069
+Valencia,USA,Drop ft,Superman: Escape from Krypton,10,10,curve,True,Point,29.102035391,-95.361892349,328,0.310344828
+Valencia,USA,Drop ft,Superman: Escape from Krypton,11,11,curve,True,Point,27.952774390,-92.666269542,328,0.344827586
+Valencia,USA,Drop ft,Superman: Escape from Krypton,12,12,curve,True,Point,26.709914218,-89.977052344,328,0.379310345
+Valencia,USA,Drop ft,Superman: Escape from Krypton,13,13,curve,True,Point,25.378425952,-87.302428034,328,0.413793103
+Valencia,USA,Drop ft,Superman: Escape from Krypton,14,14,curve,True,Point,23.963280668,-84.650583891,328,0.448275862
+Valencia,USA,Drop ft,Superman: Escape from Krypton,15,15,curve,True,Point,22.469449442,-82.029707195,328,0.482758621
+Valencia,USA,Drop ft,Superman: Escape from Krypton,16,16,curve,True,Point,20.901903351,-79.447985224,328,0.517241379
+Valencia,USA,Drop ft,Superman: Escape from Krypton,17,17,curve,True,Point,19.265613471,-76.913605257,328,0.551724138
+Valencia,USA,Drop ft,Superman: Escape from Krypton,18,18,curve,True,Point,17.565550878,-74.434754573,328,0.586206897
+Valencia,USA,Drop ft,Superman: Escape from Krypton,19,19,curve,True,Point,15.806686649,-72.019620451,328,0.620689655
+Valencia,USA,Drop ft,Superman: Escape from Krypton,20,20,curve,True,Point,13.993991861,-69.676390171,328,0.655172414
+Valencia,USA,Drop ft,Superman: Escape from Krypton,21,21,curve,True,Point,12.132437589,-67.413251010,328,0.689655172
+Valencia,USA,Drop ft,Superman: Escape from Krypton,22,22,curve,True,Point,10.226994910,-65.238390249,328,0.724137931
+Valencia,USA,Drop ft,Superman: Escape from Krypton,23,23,curve,True,Point,8.282634901,-63.159995165,328,0.758620690
+Valencia,USA,Drop ft,Superman: Escape from Krypton,24,24,curve,True,Point,6.304328638,-61.186253039,328,0.793103448
+Valencia,USA,Drop ft,Superman: Escape from Krypton,25,25,curve,True,Point,4.297047197,-59.325351148,328,0.827586207
+Valencia,USA,Drop ft,Superman: Escape from Krypton,26,26,curve,True,Point,2.265761655,-57.585476773,328,0.862068966
+Valencia,USA,Drop ft,Superman: Escape from Krypton,27,27,curve,True,Point,0.215443087,-55.974817191,328,0.896551724
+Valencia,USA,Drop ft,Superman: Escape from Krypton,28,28,curve,True,Point,-1.848937428,-54.501559683,328,0.931034483
+Valencia,USA,Drop ft,Superman: Escape from Krypton,29,29,curve,True,Point,-3.922408816,-53.173891526,328,0.965517241
+Valencia,USA,Drop ft,Superman: Escape from Krypton,30,30,curve,True,Point,-6,-52,328,1
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,31,drop,True,Point,-6,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,32,drop,True,Point,-10.909090909,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,33,drop,True,Point,-15.818181818,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,34,drop,True,Point,-20.727272727,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,35,drop,True,Point,-25.636363636,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,36,drop,True,Point,-30.545454545,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,37,drop,True,Point,-35.454545455,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,38,drop,True,Point,-40.363636364,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,39,drop,True,Point,-45.272727273,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,40,drop,True,Point,-50.181818182,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,41,drop,True,Point,-55.090909091,-52,328,
+Valencia,USA,Drop ft,Superman: Escape from Krypton,,42,drop,True,Point,-60,-52,328,
+Charlotte,USA,Drop ft,Fury 325,1,1,curve,True,Point,35.2272086,-80.8430827,320,0
+Charlotte,USA,Drop ft,Fury 325,2,2,curve,True,Point,34.796913074,-79.026603470,320,0.034482759
+Charlotte,USA,Drop ft,Fury 325,3,3,curve,True,Point,34.250167246,-77.179777989,320,0.068965517
+Charlotte,USA,Drop ft,Fury 325,4,4,curve,True,Point,33.592042322,-75.308122239,320,0.103448276
+Charlotte,USA,Drop ft,Fury 325,5,5,curve,True,Point,32.827609506,-73.417152198,320,0.137931034
+Charlotte,USA,Drop ft,Fury 325,6,6,curve,True,Point,31.961940005,-71.512383849,320,0.172413793
+Charlotte,USA,Drop ft,Fury 325,7,7,curve,True,Point,31.000105024,-69.599333171,320,0.206896552
+Charlotte,USA,Drop ft,Fury 325,8,8,curve,True,Point,29.947175767,-67.683516145,320,0.241379310
+Charlotte,USA,Drop ft,Fury 325,9,9,curve,True,Point,28.808223440,-65.770448751,320,0.275862069
+Charlotte,USA,Drop ft,Fury 325,10,10,curve,True,Point,27.588319249,-63.865646970,320,0.310344828
+Charlotte,USA,Drop ft,Fury 325,11,11,curve,True,Point,26.292534399,-61.974626782,320,0.344827586
+Charlotte,USA,Drop ft,Fury 325,12,12,curve,True,Point,24.925940094,-60.102904169,320,0.379310345
+Charlotte,USA,Drop ft,Fury 325,13,13,curve,True,Point,23.493607541,-58.255995109,320,0.413793103
+Charlotte,USA,Drop ft,Fury 325,14,14,curve,True,Point,22.000607944,-56.439415585,320,0.448275862
+Charlotte,USA,Drop ft,Fury 325,15,15,curve,True,Point,20.452012509,-54.658681575,320,0.482758621
+Charlotte,USA,Drop ft,Fury 325,16,16,curve,True,Point,18.852892441,-52.919309062,320,0.517241379
+Charlotte,USA,Drop ft,Fury 325,17,17,curve,True,Point,17.208318945,-51.226814024,320,0.551724138
+Charlotte,USA,Drop ft,Fury 325,18,18,curve,True,Point,15.523363228,-49.586712444,320,0.586206897
+Charlotte,USA,Drop ft,Fury 325,19,19,curve,True,Point,13.803096493,-48.004520300,320,0.620689655
+Charlotte,USA,Drop ft,Fury 325,20,20,curve,True,Point,12.052589946,-46.485753575,320,0.655172414
+Charlotte,USA,Drop ft,Fury 325,21,21,curve,True,Point,10.276914793,-45.035928247,320,0.689655172
+Charlotte,USA,Drop ft,Fury 325,22,22,curve,True,Point,8.481142239,-43.660560298,320,0.724137931
+Charlotte,USA,Drop ft,Fury 325,23,23,curve,True,Point,6.670343489,-42.365165709,320,0.758620690
+Charlotte,USA,Drop ft,Fury 325,24,24,curve,True,Point,4.849589749,-41.155260459,320,0.793103448
+Charlotte,USA,Drop ft,Fury 325,25,25,curve,True,Point,3.023952223,-40.036360529,320,0.827586207
+Charlotte,USA,Drop ft,Fury 325,26,26,curve,True,Point,1.198502117,-39.013981900,320,0.862068966
+Charlotte,USA,Drop ft,Fury 325,27,27,curve,True,Point,-0.621689363,-38.093640552,320,0.896551724
+Charlotte,USA,Drop ft,Fury 325,28,28,curve,True,Point,-2.431551013,-37.280852466,320,0.931034483
+Charlotte,USA,Drop ft,Fury 325,29,29,curve,True,Point,-4.226011627,-36.581133622,320,0.965517241
+Charlotte,USA,Drop ft,Fury 325,30,30,curve,True,Point,-6,-36,320,1
+Charlotte,USA,Drop ft,Fury 325,,31,drop,True,Point,-6,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,32,drop,True,Point,-10.909090909,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,33,drop,True,Point,-15.818181818,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,34,drop,True,Point,-20.727272727,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,35,drop,True,Point,-25.636363636,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,36,drop,True,Point,-30.545454545,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,37,drop,True,Point,-35.454545455,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,38,drop,True,Point,-40.363636364,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,39,drop,True,Point,-45.272727273,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,40,drop,True,Point,-50.181818182,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,41,drop,True,Point,-55.090909091,-36,320,
+Charlotte,USA,Drop ft,Fury 325,,42,drop,True,Point,-60,-36,320,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,1,1,curve,True,Point,32.183459,130.166311,307,0
+Nagashima,Japan,Drop ft,Steel Dragon 2000,2,2,curve,True,Point,33.412503027,125.579789589,307,0.034482759
+Nagashima,Japan,Drop ft,Steel Dragon 2000,3,3,curve,True,Point,34.417439021,120.784766505,307,0.068965517
+Nagashima,Japan,Drop ft,Steel Dragon 2000,4,4,curve,True,Point,35.202963788,115.799713145,307,0.103448276
+Nagashima,Japan,Drop ft,Steel Dragon 2000,5,5,curve,True,Point,35.773774132,110.643100908,307,0.137931034
+Nagashima,Japan,Drop ft,Steel Dragon 2000,6,6,curve,True,Point,36.134566858,105.333401193,307,0.172413793
+Nagashima,Japan,Drop ft,Steel Dragon 2000,7,7,curve,True,Point,36.290038772,99.889085398,307,0.206896552
+Nagashima,Japan,Drop ft,Steel Dragon 2000,8,8,curve,True,Point,36.244886679,94.328624920,307,0.241379310
+Nagashima,Japan,Drop ft,Steel Dragon 2000,9,9,curve,True,Point,36.003807382,88.670491159,307,0.275862069
+Nagashima,Japan,Drop ft,Steel Dragon 2000,10,10,curve,True,Point,35.571497688,82.933155512,307,0.310344828
+Nagashima,Japan,Drop ft,Steel Dragon 2000,11,11,curve,True,Point,34.952654402,77.135089378,307,0.344827586
+Nagashima,Japan,Drop ft,Steel Dragon 2000,12,12,curve,True,Point,34.151974328,71.294764155,307,0.379310345
+Nagashima,Japan,Drop ft,Steel Dragon 2000,13,13,curve,True,Point,33.174154271,65.430651241,307,0.413793103
+Nagashima,Japan,Drop ft,Steel Dragon 2000,14,14,curve,True,Point,32.023891036,59.561222035,307,0.448275862
+Nagashima,Japan,Drop ft,Steel Dragon 2000,15,15,curve,True,Point,30.705881429,53.704947936,307,0.482758621
+Nagashima,Japan,Drop ft,Steel Dragon 2000,16,16,curve,True,Point,29.224822254,47.880300340,307,0.517241379
+Nagashima,Japan,Drop ft,Steel Dragon 2000,17,17,curve,True,Point,27.585410317,42.105750647,307,0.551724138
+Nagashima,Japan,Drop ft,Steel Dragon 2000,18,18,curve,True,Point,25.792342422,36.399770255,307,0.586206897
+Nagashima,Japan,Drop ft,Steel Dragon 2000,19,19,curve,True,Point,23.850315374,30.780830563,307,0.620689655
+Nagashima,Japan,Drop ft,Steel Dragon 2000,20,20,curve,True,Point,21.764025978,25.267402967,307,0.655172414
+Nagashima,Japan,Drop ft,Steel Dragon 2000,21,21,curve,True,Point,19.538171040,19.877958868,307,0.689655172
+Nagashima,Japan,Drop ft,Steel Dragon 2000,22,22,curve,True,Point,17.177447364,14.630969662,307,0.724137931
+Nagashima,Japan,Drop ft,Steel Dragon 2000,23,23,curve,True,Point,14.686551756,9.544906749,307,0.758620690
+Nagashima,Japan,Drop ft,Steel Dragon 2000,24,24,curve,True,Point,12.070181020,4.638241527,307,0.793103448
+Nagashima,Japan,Drop ft,Steel Dragon 2000,25,25,curve,True,Point,9.333031961,-0.070554607,307,0.827586207
+Nagashima,Japan,Drop ft,Steel Dragon 2000,26,26,curve,True,Point,6.479801384,-4.563010253,307,0.862068966
+Nagashima,Japan,Drop ft,Steel Dragon 2000,27,27,curve,True,Point,3.515186095,-8.820654014,307,0.896551724
+Nagashima,Japan,Drop ft,Steel Dragon 2000,28,28,curve,True,Point,0.443882897,-12.825014491,307,0.931034483
+Nagashima,Japan,Drop ft,Steel Dragon 2000,29,29,curve,True,Point,-2.729411402,-16.557620286,307,0.965517241
+Nagashima,Japan,Drop ft,Steel Dragon 2000,30,30,curve,True,Point,-6,-20,307,1
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,31,drop,True,Point,-6,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,32,drop,True,Point,-10.909090909,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,33,drop,True,Point,-15.818181818,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,34,drop,True,Point,-20.727272727,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,35,drop,True,Point,-25.636363636,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,36,drop,True,Point,-30.545454545,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,37,drop,True,Point,-35.454545455,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,38,drop,True,Point,-40.363636364,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,39,drop,True,Point,-45.272727273,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,40,drop,True,Point,-50.181818182,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,41,drop,True,Point,-55.090909091,-20,307,
+Nagashima,Japan,Drop ft,Steel Dragon 2000,,42,drop,True,Point,-60,-20,307,
+Maple,Canada,Drop ft,Leviathan,1,1,curve,True,Point,43.8594952,-79.5068973,306,0
+Maple,Canada,Drop ft,Leviathan,2,2,curve,True,Point,43.657839921,-76.741340837,306,0.034482759
+Maple,Canada,Drop ft,Leviathan,3,3,curve,True,Point,43.292584676,-73.903756143,306,0.068965517
+Maple,Canada,Drop ft,Leviathan,4,4,curve,True,Point,42.769862495,-71.003431040,306,0.103448276
+Maple,Canada,Drop ft,Leviathan,5,5,curve,True,Point,42.095806410,-68.049653351,306,0.137931034
+Maple,Canada,Drop ft,Leviathan,6,6,curve,True,Point,41.276549451,-65.051710898,306,0.172413793
+Maple,Canada,Drop ft,Leviathan,7,7,curve,True,Point,40.318224648,-62.018891502,306,0.206896552
+Maple,Canada,Drop ft,Leviathan,8,8,curve,True,Point,39.226965032,-58.960482985,306,0.241379310
+Maple,Canada,Drop ft,Leviathan,9,9,curve,True,Point,38.008903635,-55.885773171,306,0.275862069
+Maple,Canada,Drop ft,Leviathan,10,10,curve,True,Point,36.670173486,-52.804049880,306,0.310344828
+Maple,Canada,Drop ft,Leviathan,11,11,curve,True,Point,35.216907616,-49.724600935,306,0.344827586
+Maple,Canada,Drop ft,Leviathan,12,12,curve,True,Point,33.655239057,-46.656714158,306,0.379310345
+Maple,Canada,Drop ft,Leviathan,13,13,curve,True,Point,31.991300838,-43.609677371,306,0.413793103
+Maple,Canada,Drop ft,Leviathan,14,14,curve,True,Point,30.231225991,-40.592778395,306,0.448275862
+Maple,Canada,Drop ft,Leviathan,15,15,curve,True,Point,28.381147546,-37.615305054,306,0.482758621
+Maple,Canada,Drop ft,Leviathan,16,16,curve,True,Point,26.447198534,-34.686545168,306,0.517241379
+Maple,Canada,Drop ft,Leviathan,17,17,curve,True,Point,24.435511985,-31.815786561,306,0.551724138
+Maple,Canada,Drop ft,Leviathan,18,18,curve,True,Point,22.352220930,-29.012317054,306,0.586206897
+Maple,Canada,Drop ft,Leviathan,19,19,curve,True,Point,20.203458401,-26.285424468,306,0.620689655
+Maple,Canada,Drop ft,Leviathan,20,20,curve,True,Point,17.995357427,-23.644396628,306,0.655172414
+Maple,Canada,Drop ft,Leviathan,21,21,curve,True,Point,15.734051039,-21.098521353,306,0.689655172
+Maple,Canada,Drop ft,Leviathan,22,22,curve,True,Point,13.425672269,-18.657086467,306,0.724137931
+Maple,Canada,Drop ft,Leviathan,23,23,curve,True,Point,11.076354146,-16.329379791,306,0.758620690
+Maple,Canada,Drop ft,Leviathan,24,24,curve,True,Point,8.692229702,-14.124689147,306,0.793103448
+Maple,Canada,Drop ft,Leviathan,25,25,curve,True,Point,6.279431966,-12.052302358,306,0.827586207
+Maple,Canada,Drop ft,Leviathan,26,26,curve,True,Point,3.844093971,-10.121507245,306,0.862068966
+Maple,Canada,Drop ft,Leviathan,27,27,curve,True,Point,1.392348745,-8.341591631,306,0.896551724
+Maple,Canada,Drop ft,Leviathan,28,28,curve,True,Point,-1.069670678,-6.721843337,306,0.931034483
+Maple,Canada,Drop ft,Leviathan,29,29,curve,True,Point,-3.535831271,-5.271550186,306,0.965517241
+Maple,Canada,Drop ft,Leviathan,30,30,curve,True,Point,-6,-4,306,1
+Maple,Canada,Drop ft,Leviathan,,31,drop,True,Point,-6,-4,306,
+Maple,Canada,Drop ft,Leviathan,,32,drop,True,Point,-10.909090909,-4,306,
+Maple,Canada,Drop ft,Leviathan,,33,drop,True,Point,-15.818181818,-4,306,
+Maple,Canada,Drop ft,Leviathan,,34,drop,True,Point,-20.727272727,-4,306,
+Maple,Canada,Drop ft,Leviathan,,35,drop,True,Point,-25.636363636,-4,306,
+Maple,Canada,Drop ft,Leviathan,,36,drop,True,Point,-30.545454545,-4,306,
+Maple,Canada,Drop ft,Leviathan,,37,drop,True,Point,-35.454545455,-4,306,
+Maple,Canada,Drop ft,Leviathan,,38,drop,True,Point,-40.363636364,-4,306,
+Maple,Canada,Drop ft,Leviathan,,39,drop,True,Point,-45.272727273,-4,306,
+Maple,Canada,Drop ft,Leviathan,,40,drop,True,Point,-50.181818182,-4,306,
+Maple,Canada,Drop ft,Leviathan,,41,drop,True,Point,-55.090909091,-4,306,
+Maple,Canada,Drop ft,Leviathan,,42,drop,True,Point,-60,-4,306,
+Doswell,USA,Drop ft,Intimidator 305,1,1,curve,True,Point,37.8601402,-77.4641492,300,0
+Doswell,USA,Drop ft,Intimidator 305,2,2,curve,True,Point,38.027977697,-74.415351771,300,0.034482759
+Doswell,USA,Drop ft,Intimidator 305,3,3,curve,True,Point,38.027241247,-71.264928674,300,0.068965517
+Doswell,USA,Drop ft,Intimidator 305,4,4,curve,True,Point,37.863325924,-68.023884563,300,0.103448276
+Doswell,USA,Drop ft,Intimidator 305,5,5,curve,True,Point,37.541626800,-64.703224089,300,0.137931034
+Doswell,USA,Drop ft,Intimidator 305,6,6,curve,True,Point,37.067538946,-61.313951902,300,0.172413793
+Doswell,USA,Drop ft,Intimidator 305,7,7,curve,True,Point,36.446457436,-57.867072656,300,0.206896552
+Doswell,USA,Drop ft,Intimidator 305,8,8,curve,True,Point,35.683777342,-54.373591000,300,0.241379310
+Doswell,USA,Drop ft,Intimidator 305,9,9,curve,True,Point,34.784893736,-50.844511588,300,0.275862069
+Doswell,USA,Drop ft,Intimidator 305,10,10,curve,True,Point,33.755201691,-47.290839070,300,0.310344828
+Doswell,USA,Drop ft,Intimidator 305,11,11,curve,True,Point,32.600096278,-43.723578098,300,0.344827586
+Doswell,USA,Drop ft,Intimidator 305,12,12,curve,True,Point,31.324972571,-40.153733323,300,0.379310345
+Doswell,USA,Drop ft,Intimidator 305,13,13,curve,True,Point,29.935225642,-36.592309398,300,0.413793103
+Doswell,USA,Drop ft,Intimidator 305,14,14,curve,True,Point,28.436250563,-33.050310974,300,0.448275862
+Doswell,USA,Drop ft,Intimidator 305,15,15,curve,True,Point,26.833442407,-29.538742703,300,0.482758621
+Doswell,USA,Drop ft,Intimidator 305,16,16,curve,True,Point,25.132196246,-26.068609235,300,0.517241379
+Doswell,USA,Drop ft,Intimidator 305,17,17,curve,True,Point,23.337907152,-22.650915223,300,0.551724138
+Doswell,USA,Drop ft,Intimidator 305,18,18,curve,True,Point,21.455970197,-19.296665318,300,0.586206897
+Doswell,USA,Drop ft,Intimidator 305,19,19,curve,True,Point,19.491780455,-16.016864172,300,0.620689655
+Doswell,USA,Drop ft,Intimidator 305,20,20,curve,True,Point,17.450732998,-12.822516436,300,0.655172414
+Doswell,USA,Drop ft,Intimidator 305,21,21,curve,True,Point,15.338222897,-9.724626763,300,0.689655172
+Doswell,USA,Drop ft,Intimidator 305,22,22,curve,True,Point,13.159645226,-6.734199802,300,0.724137931
+Doswell,USA,Drop ft,Intimidator 305,23,23,curve,True,Point,10.920395057,-3.862240207,300,0.758620690
+Doswell,USA,Drop ft,Intimidator 305,24,24,curve,True,Point,8.625867461,-1.119752629,300,0.793103448
+Doswell,USA,Drop ft,Intimidator 305,25,25,curve,True,Point,6.281457513,1.482258281,300,0.827586207
+Doswell,USA,Drop ft,Intimidator 305,26,26,curve,True,Point,3.892560283,3.932787871,300,0.862068966
+Doswell,USA,Drop ft,Intimidator 305,27,27,curve,True,Point,1.464570844,6.220831489,300,0.896551724
+Doswell,USA,Drop ft,Intimidator 305,28,28,curve,True,Point,-0.997115731,8.335384485,300,0.931034483
+Doswell,USA,Drop ft,Intimidator 305,29,29,curve,True,Point,-3.487104370,10.265442206,300,0.965517241
+Doswell,USA,Drop ft,Intimidator 305,30,30,curve,True,Point,-6,12,300,1
+Doswell,USA,Drop ft,Intimidator 305,,31,drop,True,Point,-6,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,32,drop,True,Point,-10.909090909,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,33,drop,True,Point,-15.818181818,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,34,drop,True,Point,-20.727272727,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,35,drop,True,Point,-25.636363636,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,36,drop,True,Point,-30.545454545,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,37,drop,True,Point,-35.454545455,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,38,drop,True,Point,-40.363636364,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,39,drop,True,Point,-45.272727273,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,40,drop,True,Point,-50.181818182,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,41,drop,True,Point,-55.090909091,12,300,
+Doswell,USA,Drop ft,Intimidator 305,,42,drop,True,Point,-60,12,300,
+Sandusky,USA,Drop ft,Millenium Force,1,1,curve,True,Point,41.2951563,-83.1555438,300,0
+Sandusky,USA,Drop ft,Millenium Force,2,2,curve,True,Point,41.696148296,-79.475398461,300,0.034482759
+Sandusky,USA,Drop ft,Millenium Force,3,3,curve,True,Point,41.899649066,-75.661283056,300,0.068965517
+Sandusky,USA,Drop ft,Millenium Force,4,4,curve,True,Point,41.911476210,-71.726870414,300,0.103448276
+Sandusky,USA,Drop ft,Millenium Force,5,5,curve,True,Point,41.737447330,-67.685833364,300,0.137931034
+Sandusky,USA,Drop ft,Millenium Force,6,6,curve,True,Point,41.383380025,-63.551844736,300,0.172413793
+Sandusky,USA,Drop ft,Millenium Force,7,7,curve,True,Point,40.855091898,-59.338577358,300,0.206896552
+Sandusky,USA,Drop ft,Millenium Force,8,8,curve,True,Point,40.158400549,-55.059704060,300,0.241379310
+Sandusky,USA,Drop ft,Millenium Force,9,9,curve,True,Point,39.299123579,-50.728897671,300,0.275862069
+Sandusky,USA,Drop ft,Millenium Force,10,10,curve,True,Point,38.283078589,-46.359831020,300,0.310344828
+Sandusky,USA,Drop ft,Millenium Force,11,11,curve,True,Point,37.116083180,-41.966176937,300,0.344827586
+Sandusky,USA,Drop ft,Millenium Force,12,12,curve,True,Point,35.803954953,-37.561608250,300,0.379310345
+Sandusky,USA,Drop ft,Millenium Force,13,13,curve,True,Point,34.352511508,-33.159797789,300,0.413793103
+Sandusky,USA,Drop ft,Millenium Force,14,14,curve,True,Point,32.767570447,-28.774418383,300,0.448275862
+Sandusky,USA,Drop ft,Millenium Force,15,15,curve,True,Point,31.054949371,-24.419142861,300,0.482758621
+Sandusky,USA,Drop ft,Millenium Force,16,16,curve,True,Point,29.220465880,-20.107644053,300,0.517241379
+Sandusky,USA,Drop ft,Millenium Force,17,17,curve,True,Point,27.269937576,-15.853594788,300,0.551724138
+Sandusky,USA,Drop ft,Millenium Force,18,18,curve,True,Point,25.209182059,-11.670667894,300,0.586206897
+Sandusky,USA,Drop ft,Millenium Force,19,19,curve,True,Point,23.044016930,-7.572536201,300,0.620689655
+Sandusky,USA,Drop ft,Millenium Force,20,20,curve,True,Point,20.780259790,-3.572872538,300,0.655172414
+Sandusky,USA,Drop ft,Millenium Force,21,21,curve,True,Point,18.423728240,0.314650265,300,0.689655172
+Sandusky,USA,Drop ft,Millenium Force,22,22,curve,True,Point,15.980239882,4.076359379,300,0.724137931
+Sandusky,USA,Drop ft,Millenium Force,23,23,curve,True,Point,13.455612315,7.698581976,300,0.758620690
+Sandusky,USA,Drop ft,Millenium Force,24,24,curve,True,Point,10.855663141,11.167645225,300,0.793103448
+Sandusky,USA,Drop ft,Millenium Force,25,25,curve,True,Point,8.186209961,14.469876299,300,0.827586207
+Sandusky,USA,Drop ft,Millenium Force,26,26,curve,True,Point,5.453070376,17.591602367,300,0.862068966
+Sandusky,USA,Drop ft,Millenium Force,27,27,curve,True,Point,2.662061986,20.519150600,300,0.896551724
+Sandusky,USA,Drop ft,Millenium Force,28,28,curve,True,Point,-0.180997607,23.238848169,300,0.931034483
+Sandusky,USA,Drop ft,Millenium Force,29,29,curve,True,Point,-3.070290803,25.737022246,300,0.965517241
+Sandusky,USA,Drop ft,Millenium Force,30,30,curve,True,Point,-6,28,300,1
+Sandusky,USA,Drop ft,Millenium Force,,31,drop,True,Point,-6,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,32,drop,True,Point,-10.909090909,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,33,drop,True,Point,-15.818181818,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,34,drop,True,Point,-20.727272727,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,35,drop,True,Point,-25.636363636,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,36,drop,True,Point,-30.545454545,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,37,drop,True,Point,-35.454545455,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,38,drop,True,Point,-40.363636364,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,39,drop,True,Point,-45.272727273,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,40,drop,True,Point,-50.181818182,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,41,drop,True,Point,-55.090909091,28,300,
+Sandusky,USA,Drop ft,Millenium Force,,42,drop,True,Point,-60,28,300,
+Mason,USA,Drop ft,Orion,1,1,curve,True,Point,39.3600586,-84.309939,300,0
+Mason,USA,Drop ft,Orion,2,2,curve,True,Point,40.069792230,-80.200190932,300,0.034482759
+Mason,USA,Drop ft,Orion,3,3,curve,True,Point,40.566890173,-75.925915617,300,0.068965517
+Mason,USA,Drop ft,Orion,4,4,curve,True,Point,40.856932000,-71.502895985,300,0.103448276
+Mason,USA,Drop ft,Orion,5,5,curve,True,Point,40.945497283,-66.946914961,300,0.137931034
+Mason,USA,Drop ft,Orion,6,6,curve,True,Point,40.838165593,-62.273755473,300,0.172413793
+Mason,USA,Drop ft,Orion,7,7,curve,True,Point,40.540516504,-57.499200450,300,0.206896552
+Mason,USA,Drop ft,Orion,8,8,curve,True,Point,40.058129586,-52.639032817,300,0.241379310
+Mason,USA,Drop ft,Orion,9,9,curve,True,Point,39.396584411,-47.709035504,300,0.275862069
+Mason,USA,Drop ft,Orion,10,10,curve,True,Point,38.561460551,-42.724991436,300,0.310344828
+Mason,USA,Drop ft,Orion,11,11,curve,True,Point,37.558337577,-37.702683542,300,0.344827586
+Mason,USA,Drop ft,Orion,12,12,curve,True,Point,36.392795062,-32.657894749,300,0.379310345
+Mason,USA,Drop ft,Orion,13,13,curve,True,Point,35.070412577,-27.606407984,300,0.413793103
+Mason,USA,Drop ft,Orion,14,14,curve,True,Point,33.596769695,-22.564006175,300,0.448275862
+Mason,USA,Drop ft,Orion,15,15,curve,True,Point,31.977445986,-17.546472249,300,0.482758621
+Mason,USA,Drop ft,Orion,16,16,curve,True,Point,30.218021022,-12.569589134,300,0.517241379
+Mason,USA,Drop ft,Orion,17,17,curve,True,Point,28.324074376,-7.649139757,300,0.551724138
+Mason,USA,Drop ft,Orion,18,18,curve,True,Point,26.301185619,-2.800907046,300,0.586206897
+Mason,USA,Drop ft,Orion,19,19,curve,True,Point,24.154934322,1.959326073,300,0.620689655
+Mason,USA,Drop ft,Orion,20,20,curve,True,Point,21.890900058,6.615776671,300,0.655172414
+Mason,USA,Drop ft,Orion,21,21,curve,True,Point,19.514662399,11.152661822,300,0.689655172
+Mason,USA,Drop ft,Orion,22,22,curve,True,Point,17.031800915,15.554198597,300,0.724137931
+Mason,USA,Drop ft,Orion,23,23,curve,True,Point,14.447895180,19.804604069,300,0.758620690
+Mason,USA,Drop ft,Orion,24,24,curve,True,Point,11.768524764,23.888095312,300,0.793103448
+Mason,USA,Drop ft,Orion,25,25,curve,True,Point,8.999269240,27.788889397,300,0.827586207
+Mason,USA,Drop ft,Orion,26,26,curve,True,Point,6.145708178,31.491203397,300,0.862068966
+Mason,USA,Drop ft,Orion,27,27,curve,True,Point,3.213421152,34.979254385,300,0.896551724
+Mason,USA,Drop ft,Orion,28,28,curve,True,Point,0.207987732,38.237259433,300,0.931034483
+Mason,USA,Drop ft,Orion,29,29,curve,True,Point,-2.865012509,41.249435614,300,0.965517241
+Mason,USA,Drop ft,Orion,30,30,curve,True,Point,-6,44,300,1
+Mason,USA,Drop ft,Orion,,31,drop,True,Point,-6,44,300,
+Mason,USA,Drop ft,Orion,,32,drop,True,Point,-10.909090909,44,300,
+Mason,USA,Drop ft,Orion,,33,drop,True,Point,-15.818181818,44,300,
+Mason,USA,Drop ft,Orion,,34,drop,True,Point,-20.727272727,44,300,
+Mason,USA,Drop ft,Orion,,35,drop,True,Point,-25.636363636,44,300,
+Mason,USA,Drop ft,Orion,,36,drop,True,Point,-30.545454545,44,300,
+Mason,USA,Drop ft,Orion,,37,drop,True,Point,-35.454545455,44,300,
+Mason,USA,Drop ft,Orion,,38,drop,True,Point,-40.363636364,44,300,
+Mason,USA,Drop ft,Orion,,39,drop,True,Point,-45.272727273,44,300,
+Mason,USA,Drop ft,Orion,,40,drop,True,Point,-50.181818182,44,300,
+Mason,USA,Drop ft,Orion,,41,drop,True,Point,-55.090909091,44,300,
+Mason,USA,Drop ft,Orion,,42,drop,True,Point,-60,44,300,
+Zator,Poland,Drop ft,Hyperion,1,1,curve,True,Point,49.9963053,19.4376782,269,0
+Zator,Poland,Drop ft,Hyperion,2,2,curve,True,Point,49.107047082,21.360991324,269,0.034482759
+Zator,Poland,Drop ft,Hyperion,3,3,curve,True,Point,48.081394303,23.291736915,269,0.068965517
+Zator,Poland,Drop ft,Hyperion,4,4,curve,True,Point,46.926234859,25.224925555,269,0.103448276
+Zator,Poland,Drop ft,Hyperion,5,5,curve,True,Point,45.648456647,27.155567823,269,0.137931034
+Zator,Poland,Drop ft,Hyperion,6,6,curve,True,Point,44.254947564,29.078674298,269,0.172413793
+Zator,Poland,Drop ft,Hyperion,7,7,curve,True,Point,42.752595506,30.989255562,269,0.206896552
+Zator,Poland,Drop ft,Hyperion,8,8,curve,True,Point,41.148288371,32.882322193,269,0.241379310
+Zator,Poland,Drop ft,Hyperion,9,9,curve,True,Point,39.448914056,34.752884773,269,0.275862069
+Zator,Poland,Drop ft,Hyperion,10,10,curve,True,Point,37.661360457,36.595953880,269,0.310344828
+Zator,Poland,Drop ft,Hyperion,11,11,curve,True,Point,35.792515470,38.406540095,269,0.344827586
+Zator,Poland,Drop ft,Hyperion,12,12,curve,True,Point,33.849266994,40.179653998,269,0.379310345
+Zator,Poland,Drop ft,Hyperion,13,13,curve,True,Point,31.838502924,41.910306168,269,0.413793103
+Zator,Poland,Drop ft,Hyperion,14,14,curve,True,Point,29.767111158,43.593507186,269,0.448275862
+Zator,Poland,Drop ft,Hyperion,15,15,curve,True,Point,27.641979592,45.224267632,269,0.482758621
+Zator,Poland,Drop ft,Hyperion,16,16,curve,True,Point,25.469996124,46.797598085,269,0.517241379
+Zator,Poland,Drop ft,Hyperion,17,17,curve,True,Point,23.258048649,48.308509126,269,0.551724138
+Zator,Poland,Drop ft,Hyperion,18,18,curve,True,Point,21.013025066,49.752011334,269,0.586206897
+Zator,Poland,Drop ft,Hyperion,19,19,curve,True,Point,18.741813270,51.123115289,269,0.620689655
+Zator,Poland,Drop ft,Hyperion,20,20,curve,True,Point,16.451301159,52.416831572,269,0.655172414
+Zator,Poland,Drop ft,Hyperion,21,21,curve,True,Point,14.148376629,53.628170763,269,0.689655172
+Zator,Poland,Drop ft,Hyperion,22,22,curve,True,Point,11.839927577,54.752143440,269,0.724137931
+Zator,Poland,Drop ft,Hyperion,23,23,curve,True,Point,9.532841900,55.783760185,269,0.758620690
+Zator,Poland,Drop ft,Hyperion,24,24,curve,True,Point,7.234007496,56.718031578,269,0.793103448
+Zator,Poland,Drop ft,Hyperion,25,25,curve,True,Point,4.950312260,57.549968197,269,0.827586207
+Zator,Poland,Drop ft,Hyperion,26,26,curve,True,Point,2.688644089,58.274580623,269,0.862068966
+Zator,Poland,Drop ft,Hyperion,27,27,curve,True,Point,0.455890881,58.886879437,269,0.896551724
+Zator,Poland,Drop ft,Hyperion,28,28,curve,True,Point,-1.741059467,59.381875218,269,0.931034483
+Zator,Poland,Drop ft,Hyperion,29,29,curve,True,Point,-3.895319060,59.754578545,269,0.965517241
+Zator,Poland,Drop ft,Hyperion,30,30,curve,True,Point,-6,60,269,1
+Zator,Poland,Drop ft,Hyperion,,31,drop,True,Point,-6,60,269,
+Zator,Poland,Drop ft,Hyperion,,32,drop,True,Point,-10.909090909,60,269,
+Zator,Poland,Drop ft,Hyperion,,33,drop,True,Point,-15.818181818,60,269,
+Zator,Poland,Drop ft,Hyperion,,34,drop,True,Point,-20.727272727,60,269,
+Zator,Poland,Drop ft,Hyperion,,35,drop,True,Point,-25.636363636,60,269,
+Zator,Poland,Drop ft,Hyperion,,36,drop,True,Point,-30.545454545,60,269,
+Zator,Poland,Drop ft,Hyperion,,37,drop,True,Point,-35.454545455,60,269,
+Zator,Poland,Drop ft,Hyperion,,38,drop,True,Point,-40.363636364,60,269,
+Zator,Poland,Drop ft,Hyperion,,39,drop,True,Point,-45.272727273,60,269,
+Zator,Poland,Drop ft,Hyperion,,40,drop,True,Point,-50.181818182,60,269,
+Zator,Poland,Drop ft,Hyperion,,41,drop,True,Point,-55.090909091,60,269,
+Zator,Poland,Drop ft,Hyperion,,42,drop,True,Point,-60,60,269,
+Xinjian,China,Drop ft,Coaster Through the Clouds,1,1,curve,True,Point,28.6958362,115.8090938,256,0
+Xinjian,China,Drop ft,Coaster Through the Clouds,2,2,curve,True,Point,28.364726178,114.225044118,256,0.034482759
+Xinjian,China,Drop ft,Coaster Through the Clouds,3,3,curve,True,Point,27.933398898,112.612017971,256,0.068965517
+Xinjian,China,Drop ft,Coaster Through the Clouds,4,4,curve,True,Point,27.406122164,110.974912130,256,0.103448276
+Xinjian,China,Drop ft,Coaster Through the Clouds,5,5,curve,True,Point,26.787163784,109.318623361,256,0.137931034
+Xinjian,China,Drop ft,Coaster Through the Clouds,6,6,curve,True,Point,26.080791561,107.648048433,256,0.172413793
+Xinjian,China,Drop ft,Coaster Through the Clouds,7,7,curve,True,Point,25.291273302,105.968084115,256,0.206896552
+Xinjian,China,Drop ft,Coaster Through the Clouds,8,8,curve,True,Point,24.422876813,104.283627174,256,0.241379310
+Xinjian,China,Drop ft,Coaster Through the Clouds,9,9,curve,True,Point,23.479869898,102.599574379,256,0.275862069
+Xinjian,China,Drop ft,Coaster Through the Clouds,10,10,curve,True,Point,22.466520363,100.920822498,256,0.310344828
+Xinjian,China,Drop ft,Coaster Through the Clouds,11,11,curve,True,Point,21.387096014,99.252268300,256,0.344827586
+Xinjian,China,Drop ft,Coaster Through the Clouds,12,12,curve,True,Point,20.245864656,97.598808553,256,0.379310345
+Xinjian,China,Drop ft,Coaster Through the Clouds,13,13,curve,True,Point,19.047094095,95.965340024,256,0.413793103
+Xinjian,China,Drop ft,Coaster Through the Clouds,14,14,curve,True,Point,17.795052137,94.356759483,256,0.448275862
+Xinjian,China,Drop ft,Coaster Through the Clouds,15,15,curve,True,Point,16.494006586,92.777963697,256,0.482758621
+Xinjian,China,Drop ft,Coaster Through the Clouds,16,16,curve,True,Point,15.148225248,91.233849435,256,0.517241379
+Xinjian,China,Drop ft,Coaster Through the Clouds,17,17,curve,True,Point,13.761975929,89.729313465,256,0.551724138
+Xinjian,China,Drop ft,Coaster Through the Clouds,18,18,curve,True,Point,12.339526435,88.269252556,256,0.586206897
+Xinjian,China,Drop ft,Coaster Through the Clouds,19,19,curve,True,Point,10.885144570,86.858563475,256,0.620689655
+Xinjian,China,Drop ft,Coaster Through the Clouds,20,20,curve,True,Point,9.403098140,85.502142991,256,0.655172414
+Xinjian,China,Drop ft,Coaster Through the Clouds,21,21,curve,True,Point,7.897654952,84.204887872,256,0.689655172
+Xinjian,China,Drop ft,Coaster Through the Clouds,22,22,curve,True,Point,6.373082809,82.971694887,256,0.724137931
+Xinjian,China,Drop ft,Coaster Through the Clouds,23,23,curve,True,Point,4.833649519,81.807460803,256,0.758620690
+Xinjian,China,Drop ft,Coaster Through the Clouds,24,24,curve,True,Point,3.283622886,80.717082389,256,0.793103448
+Xinjian,China,Drop ft,Coaster Through the Clouds,25,25,curve,True,Point,1.727270715,79.705456414,256,0.827586207
+Xinjian,China,Drop ft,Coaster Through the Clouds,26,26,curve,True,Point,0.168860813,78.777479645,256,0.862068966
+Xinjian,China,Drop ft,Coaster Through the Clouds,27,27,curve,True,Point,-1.387339015,77.938048851,256,0.896551724
+Xinjian,China,Drop ft,Coaster Through the Clouds,28,28,curve,True,Point,-2.937060963,77.192060800,256,0.931034483
+Xinjian,China,Drop ft,Coaster Through the Clouds,29,29,curve,True,Point,-4.476037227,76.544412260,256,0.965517241
+Xinjian,China,Drop ft,Coaster Through the Clouds,30,30,curve,True,Point,-6,76,256,1
+Xinjian,China,Drop ft,Coaster Through the Clouds,,31,drop,True,Point,-6,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,32,drop,True,Point,-10.909090909,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,33,drop,True,Point,-15.818181818,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,34,drop,True,Point,-20.727272727,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,35,drop,True,Point,-25.636363636,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,36,drop,True,Point,-30.545454545,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,37,drop,True,Point,-35.454545455,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,38,drop,True,Point,-40.363636364,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,39,drop,True,Point,-45.272727273,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,40,drop,True,Point,-50.181818182,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,41,drop,True,Point,-55.090909091,76,256,
+Xinjian,China,Drop ft,Coaster Through the Clouds,,42,drop,True,Point,-60,76,256,
+Salou,Spain,Drop ft,Shambhala,1,1,curve,True,Point,41.0768193,1.1440411,256,0
+Salou,Spain,Drop ft,Shambhala,2,2,curve,True,Point,41.179516467,4.278239098,256,0.034482759
+Salou,Spain,Drop ft,Shambhala,3,3,curve,True,Point,41.106808668,7.512931637,256,0.068965517
+Salou,Spain,Drop ft,Shambhala,4,4,curve,True,Point,40.864486647,10.836942863,256,0.103448276
+Salou,Spain,Drop ft,Shambhala,5,5,curve,True,Point,40.458341149,14.239096924,256,0.137931034
+Salou,Spain,Drop ft,Shambhala,6,6,curve,True,Point,39.894162917,17.708217968,256,0.172413793
+Salou,Spain,Drop ft,Shambhala,7,7,curve,True,Point,39.177742696,21.233130140,256,0.206896552
+Salou,Spain,Drop ft,Shambhala,8,8,curve,True,Point,38.314871230,24.802657588,256,0.241379310
+Salou,Spain,Drop ft,Shambhala,9,9,curve,True,Point,37.311339263,28.405624459,256,0.275862069
+Salou,Spain,Drop ft,Shambhala,10,10,curve,True,Point,36.172937539,32.030854901,256,0.310344828
+Salou,Spain,Drop ft,Shambhala,11,11,curve,True,Point,34.905456802,35.667173060,256,0.344827586
+Salou,Spain,Drop ft,Shambhala,12,12,curve,True,Point,33.514687796,39.303403083,256,0.379310345
+Salou,Spain,Drop ft,Shambhala,13,13,curve,True,Point,32.006421265,42.928369118,256,0.413793103
+Salou,Spain,Drop ft,Shambhala,14,14,curve,True,Point,30.386447954,46.530895312,256,0.448275862
+Salou,Spain,Drop ft,Shambhala,15,15,curve,True,Point,28.660558606,50.099805811,256,0.482758621
+Salou,Spain,Drop ft,Shambhala,16,16,curve,True,Point,26.834543966,53.623924763,256,0.517241379
+Salou,Spain,Drop ft,Shambhala,17,17,curve,True,Point,24.914194778,57.092076315,256,0.551724138
+Salou,Spain,Drop ft,Shambhala,18,18,curve,True,Point,22.905301785,60.493084614,256,0.586206897
+Salou,Spain,Drop ft,Shambhala,19,19,curve,True,Point,20.813655732,63.815773806,256,0.620689655
+Salou,Spain,Drop ft,Shambhala,20,20,curve,True,Point,18.645047364,67.048968040,256,0.655172414
+Salou,Spain,Drop ft,Shambhala,21,21,curve,True,Point,16.405267423,70.181491462,256,0.689655172
+Salou,Spain,Drop ft,Shambhala,22,22,curve,True,Point,14.100106655,73.202168220,256,0.724137931
+Salou,Spain,Drop ft,Shambhala,23,23,curve,True,Point,11.735355803,76.099822460,256,0.758620690
+Salou,Spain,Drop ft,Shambhala,24,24,curve,True,Point,9.316805611,78.863278329,256,0.793103448
+Salou,Spain,Drop ft,Shambhala,25,25,curve,True,Point,6.850246824,81.481359975,256,0.827586207
+Salou,Spain,Drop ft,Shambhala,26,26,curve,True,Point,4.341470186,83.942891544,256,0.862068966
+Salou,Spain,Drop ft,Shambhala,27,27,curve,True,Point,1.796266440,86.236697184,256,0.896551724
+Salou,Spain,Drop ft,Shambhala,28,28,curve,True,Point,-0.779573669,88.351601042,256,0.931034483
+Salou,Spain,Drop ft,Shambhala,29,29,curve,True,Point,-3.380259397,90.276427265,256,0.965517241
+Salou,Spain,Drop ft,Shambhala,30,30,curve,True,Point,-6,92,256,1
+Salou,Spain,Drop ft,Shambhala,,31,drop,True,Point,-6,92,256,
+Salou,Spain,Drop ft,Shambhala,,32,drop,True,Point,-10.909090909,92,256,
+Salou,Spain,Drop ft,Shambhala,,33,drop,True,Point,-15.818181818,92,256,
+Salou,Spain,Drop ft,Shambhala,,34,drop,True,Point,-20.727272727,92,256,
+Salou,Spain,Drop ft,Shambhala,,35,drop,True,Point,-25.636363636,92,256,
+Salou,Spain,Drop ft,Shambhala,,36,drop,True,Point,-30.545454545,92,256,
+Salou,Spain,Drop ft,Shambhala,,37,drop,True,Point,-35.454545455,92,256,
+Salou,Spain,Drop ft,Shambhala,,38,drop,True,Point,-40.363636364,92,256,
+Salou,Spain,Drop ft,Shambhala,,39,drop,True,Point,-45.272727273,92,256,
+Salou,Spain,Drop ft,Shambhala,,40,drop,True,Point,-50.181818182,92,256,
+Salou,Spain,Drop ft,Shambhala,,41,drop,True,Point,-55.090909091,92,256,
+Salou,Spain,Drop ft,Shambhala,,42,drop,True,Point,-60,92,256,
+Jackson,USA,Geography,Kingda Ka,1,1,curve,False,Point,39.7765048,-74.8623849,-75,0
+Jackson,USA,Geography,Kingda Ka,2,2,curve,False,Point,39.854131366,-71.854430092,-75,0.034482759
+Jackson,USA,Geography,Kingda Ka,3,3,curve,False,Point,39.762785990,-68.751220874,-75,0.068965517
+Jackson,USA,Geography,Kingda Ka,4,4,curve,False,Point,39.508099469,-65.563441864,-75,0.103448276
+Jackson,USA,Geography,Kingda Ka,5,5,curve,False,Point,39.095702601,-62.301777680,-75,0.137931034
+Jackson,USA,Geography,Kingda Ka,6,6,curve,False,Point,38.531226183,-58.976912940,-75,0.172413793
+Jackson,USA,Geography,Kingda Ka,7,7,curve,False,Point,37.820301012,-55.599532263,-75,0.206896552
+Jackson,USA,Geography,Kingda Ka,8,8,curve,False,Point,36.968557885,-52.180320267,-75,0.241379310
+Jackson,USA,Geography,Kingda Ka,9,9,curve,False,Point,35.981627600,-48.729961571,-75,0.275862069
+Jackson,USA,Geography,Kingda Ka,10,10,curve,False,Point,34.865140955,-45.259140792,-75,0.310344828
+Jackson,USA,Geography,Kingda Ka,11,11,curve,False,Point,33.624728745,-41.778542548,-75,0.344827586
+Jackson,USA,Geography,Kingda Ka,12,12,curve,False,Point,32.266021769,-38.298851459,-75,0.379310345
+Jackson,USA,Geography,Kingda Ka,13,13,curve,False,Point,30.794650823,-34.830752142,-75,0.413793103
+Jackson,USA,Geography,Kingda Ka,14,14,curve,False,Point,29.216246706,-31.384929215,-75,0.448275862
+Jackson,USA,Geography,Kingda Ka,15,15,curve,False,Point,27.536440214,-27.972067297,-75,0.482758621
+Jackson,USA,Geography,Kingda Ka,16,16,curve,False,Point,25.760862144,-24.602851007,-75,0.517241379
+Jackson,USA,Geography,Kingda Ka,17,17,curve,False,Point,23.895143294,-21.287964961,-75,0.551724138
+Jackson,USA,Geography,Kingda Ka,18,18,curve,False,Point,21.944914461,-18.038093779,-75,0.586206897
+Jackson,USA,Geography,Kingda Ka,19,19,curve,False,Point,19.915806443,-14.863922079,-75,0.620689655
+Jackson,USA,Geography,Kingda Ka,20,20,curve,False,Point,17.813450036,-11.776134479,-75,0.655172414
+Jackson,USA,Geography,Kingda Ka,21,21,curve,False,Point,15.643476038,-8.785415598,-75,0.689655172
+Jackson,USA,Geography,Kingda Ka,22,22,curve,False,Point,13.411515246,-5.902450052,-75,0.724137931
+Jackson,USA,Geography,Kingda Ka,23,23,curve,False,Point,11.123198457,-3.137922462,-75,0.758620690
+Jackson,USA,Geography,Kingda Ka,24,24,curve,False,Point,8.784156469,-0.502517445,-75,0.793103448
+Jackson,USA,Geography,Kingda Ka,25,25,curve,False,Point,6.400020079,1.993080381,-75,0.827586207
+Jackson,USA,Geography,Kingda Ka,26,26,curve,False,Point,3.976420084,4.338186397,-75,0.862068966
+Jackson,USA,Geography,Kingda Ka,27,27,curve,False,Point,1.518987281,6.522115985,-75,0.896551724
+Jackson,USA,Geography,Kingda Ka,28,28,curve,False,Point,-0.966647532,8.534184527,-75,0.931034483
+Jackson,USA,Geography,Kingda Ka,29,29,curve,False,Point,-3.474853558,10.363707405,-75,0.965517241
+Jackson,USA,Geography,Kingda Ka,30,30,curve,False,Point,-6,12,-75,1
+Jackson,USA,Geography,Kingda Ka,,31,drop,False,Point,-6,12,-75,
+Jackson,USA,Geography,Kingda Ka,,32,drop,False,Point,-10.909090909,12,-75,
+Jackson,USA,Geography,Kingda Ka,,33,drop,False,Point,-15.818181818,12,-75,
+Jackson,USA,Geography,Kingda Ka,,34,drop,False,Point,-20.727272727,12,-75,
+Jackson,USA,Geography,Kingda Ka,,35,drop,False,Point,-25.636363636,12,-75,
+Jackson,USA,Geography,Kingda Ka,,36,drop,False,Point,-30.545454545,12,-75,
+Jackson,USA,Geography,Kingda Ka,,37,drop,False,Point,-35.454545455,12,-75,
+Jackson,USA,Geography,Kingda Ka,,38,drop,False,Point,-40.363636364,12,-75,
+Jackson,USA,Geography,Kingda Ka,,39,drop,False,Point,-45.272727273,12,-75,
+Jackson,USA,Geography,Kingda Ka,,40,drop,False,Point,-50.181818182,12,-75,
+Jackson,USA,Geography,Kingda Ka,,41,drop,False,Point,-55.090909091,12,-75,
+Jackson,USA,Geography,Kingda Ka,,42,drop,False,Point,-60,12,-75,
+Sandusky,USA,Geography,Top Thrill Dragster,1,1,curve,False,Point,41.2951563,-83.1555438,-83,0
+Sandusky,USA,Geography,Top Thrill Dragster,2,2,curve,False,Point,40.497575169,-81.614067533,-83,0.034482759
+Sandusky,USA,Geography,Top Thrill Dragster,3,3,curve,False,Point,39.588115178,-80.071467976,-83,0.068965517
+Sandusky,USA,Geography,Top Thrill Dragster,4,4,curve,False,Point,38.572593927,-78.531577454,-83,0.103448276
+Sandusky,USA,Geography,Top Thrill Dragster,5,5,curve,False,Point,37.456829018,-76.998228296,-83,0.137931034
+Sandusky,USA,Geography,Top Thrill Dragster,6,6,curve,False,Point,36.246638052,-75.475252830,-83,0.172413793
+Sandusky,USA,Geography,Top Thrill Dragster,7,7,curve,False,Point,34.947838628,-73.966483381,-83,0.206896552
+Sandusky,USA,Geography,Top Thrill Dragster,8,8,curve,False,Point,33.566248350,-72.475752278,-83,0.241379310
+Sandusky,USA,Geography,Top Thrill Dragster,9,9,curve,False,Point,32.107684816,-71.006891849,-83,0.275862069
+Sandusky,USA,Geography,Top Thrill Dragster,10,10,curve,False,Point,30.577965629,-69.563734419,-83,0.310344828
+Sandusky,USA,Geography,Top Thrill Dragster,11,11,curve,False,Point,28.982908388,-68.150112317,-83,0.344827586
+Sandusky,USA,Geography,Top Thrill Dragster,12,12,curve,False,Point,27.328330696,-66.769857871,-83,0.379310345
+Sandusky,USA,Geography,Top Thrill Dragster,13,13,curve,False,Point,25.620050153,-65.426803406,-83,0.413793103
+Sandusky,USA,Geography,Top Thrill Dragster,14,14,curve,False,Point,23.863884360,-64.124781252,-83,0.448275862
+Sandusky,USA,Geography,Top Thrill Dragster,15,15,curve,False,Point,22.065650917,-62.867623734,-83,0.482758621
+Sandusky,USA,Geography,Top Thrill Dragster,16,16,curve,False,Point,20.231167426,-61.659163181,-83,0.517241379
+Sandusky,USA,Geography,Top Thrill Dragster,17,17,curve,False,Point,18.366251488,-60.503231919,-83,0.551724138
+Sandusky,USA,Geography,Top Thrill Dragster,18,18,curve,False,Point,16.476720703,-59.403662276,-83,0.586206897
+Sandusky,USA,Geography,Top Thrill Dragster,19,19,curve,False,Point,14.568392673,-58.364286580,-83,0.620689655
+Sandusky,USA,Geography,Top Thrill Dragster,20,20,curve,False,Point,12.647084998,-57.388937158,-83,0.655172414
+Sandusky,USA,Geography,Top Thrill Dragster,21,21,curve,False,Point,10.718615279,-56.481446336,-83,0.689655172
+Sandusky,USA,Geography,Top Thrill Dragster,22,22,curve,False,Point,8.788801118,-55.645646443,-83,0.724137931
+Sandusky,USA,Geography,Top Thrill Dragster,23,23,curve,False,Point,6.863460115,-54.885369806,-83,0.758620690
+Sandusky,USA,Geography,Top Thrill Dragster,24,24,curve,False,Point,4.948409871,-54.204448751,-83,0.793103448
+Sandusky,USA,Geography,Top Thrill Dragster,25,25,curve,False,Point,3.049467987,-53.606715607,-83,0.827586207
+Sandusky,USA,Geography,Top Thrill Dragster,26,26,curve,False,Point,1.172452064,-53.096002701,-83,0.862068966
+Sandusky,USA,Geography,Top Thrill Dragster,27,27,curve,False,Point,-0.676820297,-52.676142360,-83,0.896551724
+Sandusky,USA,Geography,Top Thrill Dragster,28,28,curve,False,Point,-2.492531495,-52.350966911,-83,0.931034483
+Sandusky,USA,Geography,Top Thrill Dragster,29,29,curve,False,Point,-4.268863930,-52.124308682,-83,0.965517241
+Sandusky,USA,Geography,Top Thrill Dragster,30,30,curve,False,Point,-6,-52,-83,1
+Sandusky,USA,Geography,Top Thrill Dragster,,31,drop,False,Point,-6,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,32,drop,False,Point,-10.909090909,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,33,drop,False,Point,-15.818181818,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,34,drop,False,Point,-20.727272727,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,35,drop,False,Point,-25.636363636,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,36,drop,False,Point,-30.545454545,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,37,drop,False,Point,-35.454545455,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,38,drop,False,Point,-40.363636364,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,39,drop,False,Point,-45.272727273,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,40,drop,False,Point,-50.181818182,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,41,drop,False,Point,-55.090909091,-52,-83,
+Sandusky,USA,Geography,Top Thrill Dragster,,42,drop,False,Point,-60,-52,-83,
+Salou,Spain,Geography,Red Force,1,1,curve,False,Point,41.0768193,1.1440411,1,0
+Salou,Spain,Geography,Red Force,2,2,curve,False,Point,40.220657965,2.567303840,1,0.034482759
+Salou,Spain,Geography,Red Force,3,3,curve,False,Point,39.257581557,3.984783701,1,0.068965517
+Salou,Spain,Geography,Red Force,4,4,curve,False,Point,38.193380821,5.393177231,1,0.103448276
+Salou,Spain,Geography,Red Force,5,5,curve,False,Point,37.033846500,6.789180979,1,0.137931034
+Salou,Spain,Geography,Red Force,6,6,curve,False,Point,35.784769338,8.169491493,1,0.172413793
+Salou,Spain,Geography,Red Force,7,7,curve,False,Point,34.451940080,9.530805321,1,0.206896552
+Salou,Spain,Geography,Red Force,8,8,curve,False,Point,33.041149470,10.869819013,1,0.241379310
+Salou,Spain,Geography,Red Force,9,9,curve,False,Point,31.558188252,12.183229117,1,0.275862069
+Salou,Spain,Geography,Red Force,10,10,curve,False,Point,30.008847170,13.467732182,1,0.310344828
+Salou,Spain,Geography,Red Force,11,11,curve,False,Point,28.398916968,14.720024755,1,0.344827586
+Salou,Spain,Geography,Red Force,12,12,curve,False,Point,26.734188390,15.936803387,1,0.379310345
+Salou,Spain,Geography,Red Force,13,13,curve,False,Point,25.020452181,17.114764624,1,0.413793103
+Salou,Spain,Geography,Red Force,14,14,curve,False,Point,23.263499084,18.250605017,1,0.448275862
+Salou,Spain,Geography,Red Force,15,15,curve,False,Point,21.469119843,19.341021113,1,0.482758621
+Salou,Spain,Geography,Red Force,16,16,curve,False,Point,19.643105203,20.382709461,1,0.517241379
+Salou,Spain,Geography,Red Force,17,17,curve,False,Point,17.791245907,21.372366610,1,0.551724138
+Salou,Spain,Geography,Red Force,18,18,curve,False,Point,15.919332701,22.306689107,1,0.586206897
+Salou,Spain,Geography,Red Force,19,19,curve,False,Point,14.033156327,23.182373503,1,0.620689655
+Salou,Spain,Geography,Red Force,20,20,curve,False,Point,12.138507530,23.996116345,1,0.655172414
+Salou,Spain,Geography,Red Force,21,21,curve,False,Point,10.241177055,24.744614182,1,0.689655172
+Salou,Spain,Geography,Red Force,22,22,curve,False,Point,8.346955644,25.424563562,1,0.724137931
+Salou,Spain,Geography,Red Force,23,23,curve,False,Point,6.461634043,26.032661034,1,0.758620690
+Salou,Spain,Geography,Red Force,24,24,curve,False,Point,4.591002995,26.565603147,1,0.793103448
+Salou,Spain,Geography,Red Force,25,25,curve,False,Point,2.740853245,27.020086450,1,0.827586207
+Salou,Spain,Geography,Red Force,26,26,curve,False,Point,0.916975536,27.392807490,1,0.862068966
+Salou,Spain,Geography,Red Force,27,27,curve,False,Point,-0.874839387,27.680462816,1,0.896551724
+Salou,Spain,Geography,Red Force,28,28,curve,False,Point,-2.628800780,27.879748978,1,0.931034483
+Salou,Spain,Geography,Red Force,29,29,curve,False,Point,-4.339117899,27.987362523,1,0.965517241
+Salou,Spain,Geography,Red Force,30,30,curve,False,Point,-6,28,1,1
+Salou,Spain,Geography,Red Force,,31,drop,False,Point,-6,28,1,
+Salou,Spain,Geography,Red Force,,32,drop,False,Point,-10.909090909,28,1,
+Salou,Spain,Geography,Red Force,,33,drop,False,Point,-15.818181818,28,1,
+Salou,Spain,Geography,Red Force,,34,drop,False,Point,-20.727272727,28,1,
+Salou,Spain,Geography,Red Force,,35,drop,False,Point,-25.636363636,28,1,
+Salou,Spain,Geography,Red Force,,36,drop,False,Point,-30.545454545,28,1,
+Salou,Spain,Geography,Red Force,,37,drop,False,Point,-35.454545455,28,1,
+Salou,Spain,Geography,Red Force,,38,drop,False,Point,-40.363636364,28,1,
+Salou,Spain,Geography,Red Force,,39,drop,False,Point,-45.272727273,28,1,
+Salou,Spain,Geography,Red Force,,40,drop,False,Point,-50.181818182,28,1,
+Salou,Spain,Geography,Red Force,,41,drop,False,Point,-55.090909091,28,1,
+Salou,Spain,Geography,Red Force,,42,drop,False,Point,-60,28,1,
+Valencia,USA,Geography,Superman: Escape from Krypton,1,1,curve,False,Point,34.4131941,-118.559849,-119,0
+Valencia,USA,Geography,Superman: Escape from Krypton,2,2,curve,False,Point,33.610880199,-117.458204707,-119,0.034482759
+Valencia,USA,Geography,Superman: Escape from Krypton,3,3,curve,False,Point,32.721594859,-116.368988577,-119,0.068965517
+Valencia,USA,Geography,Superman: Escape from Krypton,4,4,curve,False,Point,31.750309157,-115.294483588,-119,0.103448276
+Valencia,USA,Geography,Superman: Escape from Krypton,5,5,curve,False,Point,30.701994169,-114.236972719,-119,0.137931034
+Valencia,USA,Geography,Superman: Escape from Krypton,6,6,curve,False,Point,29.581620972,-113.198738947,-119,0.172413793
+Valencia,USA,Geography,Superman: Escape from Krypton,7,7,curve,False,Point,28.394160641,-112.182065250,-119,0.206896552
+Valencia,USA,Geography,Superman: Escape from Krypton,8,8,curve,False,Point,27.144584254,-111.189234606,-119,0.241379310
+Valencia,USA,Geography,Superman: Escape from Krypton,9,9,curve,False,Point,25.837862886,-110.222529993,-119,0.275862069
+Valencia,USA,Geography,Superman: Escape from Krypton,10,10,curve,False,Point,24.478967614,-109.284234388,-119,0.310344828
+Valencia,USA,Geography,Superman: Escape from Krypton,11,11,curve,False,Point,23.072869515,-108.376630770,-119,0.344827586
+Valencia,USA,Geography,Superman: Escape from Krypton,12,12,curve,False,Point,21.624539664,-107.502002116,-119,0.379310345
+Valencia,USA,Geography,Superman: Escape from Krypton,13,13,curve,False,Point,20.138949139,-106.662631404,-119,0.413793103
+Valencia,USA,Geography,Superman: Escape from Krypton,14,14,curve,False,Point,18.621069015,-105.860801612,-119,0.448275862
+Valencia,USA,Geography,Superman: Escape from Krypton,15,15,curve,False,Point,17.075870370,-105.098795719,-119,0.482758621
+Valencia,USA,Geography,Superman: Escape from Krypton,16,16,curve,False,Point,15.508324278,-104.378896700,-119,0.517241379
+Valencia,USA,Geography,Superman: Escape from Krypton,17,17,curve,False,Point,13.923401818,-103.703387536,-119,0.551724138
+Valencia,USA,Geography,Superman: Escape from Krypton,18,18,curve,False,Point,12.326074065,-103.074551203,-119,0.586206897
+Valencia,USA,Geography,Superman: Escape from Krypton,19,19,curve,False,Point,10.721312095,-102.494670679,-119,0.620689655
+Valencia,USA,Geography,Superman: Escape from Krypton,20,20,curve,False,Point,9.114086986,-101.966028942,-119,0.655172414
+Valencia,USA,Geography,Superman: Escape from Krypton,21,21,curve,False,Point,7.509369813,-101.490908971,-119,0.689655172
+Valencia,USA,Geography,Superman: Escape from Krypton,22,22,curve,False,Point,5.912131653,-101.071593742,-119,0.724137931
+Valencia,USA,Geography,Superman: Escape from Krypton,23,23,curve,False,Point,4.327343581,-100.710366234,-119,0.758620690
+Valencia,USA,Geography,Superman: Escape from Krypton,24,24,curve,False,Point,2.759976676,-100.409509425,-119,0.793103448
+Valencia,USA,Geography,Superman: Escape from Krypton,25,25,curve,False,Point,1.215002013,-100.171306292,-119,0.827586207
+Valencia,USA,Geography,Superman: Escape from Krypton,26,26,curve,False,Point,-0.302609332,-99.998039814,-119,0.862068966
+Valencia,USA,Geography,Superman: Escape from Krypton,27,27,curve,False,Point,-1.787886282,-99.891992967,-119,0.896551724
+Valencia,USA,Geography,Superman: Escape from Krypton,28,28,curve,False,Point,-3.235857761,-99.855448731,-119,0.931034483
+Valencia,USA,Geography,Superman: Escape from Krypton,29,29,curve,False,Point,-4.641552693,-99.890690083,-119,0.965517241
+Valencia,USA,Geography,Superman: Escape from Krypton,30,30,curve,False,Point,-6,-100,-119,1
+Valencia,USA,Geography,Superman: Escape from Krypton,,31,drop,False,Point,-6,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,32,drop,False,Point,-10.909090909,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,33,drop,False,Point,-15.818181818,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,34,drop,False,Point,-20.727272727,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,35,drop,False,Point,-25.636363636,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,36,drop,False,Point,-30.545454545,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,37,drop,False,Point,-35.454545455,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,38,drop,False,Point,-40.363636364,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,39,drop,False,Point,-45.272727273,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,40,drop,False,Point,-50.181818182,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,41,drop,False,Point,-55.090909091,-100,-119,
+Valencia,USA,Geography,Superman: Escape from Krypton,,42,drop,False,Point,-60,-100,-119,
+Charlotte,USA,Geography,Fury 325,1,1,curve,False,Point,35.2272086,-80.8430827,-81,0
+Charlotte,USA,Geography,Fury 325,2,2,curve,False,Point,34.796913074,-79.026603470,-81,0.034482759
+Charlotte,USA,Geography,Fury 325,3,3,curve,False,Point,34.250167246,-77.179777989,-81,0.068965517
+Charlotte,USA,Geography,Fury 325,4,4,curve,False,Point,33.592042322,-75.308122239,-81,0.103448276
+Charlotte,USA,Geography,Fury 325,5,5,curve,False,Point,32.827609506,-73.417152198,-81,0.137931034
+Charlotte,USA,Geography,Fury 325,6,6,curve,False,Point,31.961940005,-71.512383849,-81,0.172413793
+Charlotte,USA,Geography,Fury 325,7,7,curve,False,Point,31.000105024,-69.599333171,-81,0.206896552
+Charlotte,USA,Geography,Fury 325,8,8,curve,False,Point,29.947175767,-67.683516145,-81,0.241379310
+Charlotte,USA,Geography,Fury 325,9,9,curve,False,Point,28.808223440,-65.770448751,-81,0.275862069
+Charlotte,USA,Geography,Fury 325,10,10,curve,False,Point,27.588319249,-63.865646970,-81,0.310344828
+Charlotte,USA,Geography,Fury 325,11,11,curve,False,Point,26.292534399,-61.974626782,-81,0.344827586
+Charlotte,USA,Geography,Fury 325,12,12,curve,False,Point,24.925940094,-60.102904169,-81,0.379310345
+Charlotte,USA,Geography,Fury 325,13,13,curve,False,Point,23.493607541,-58.255995109,-81,0.413793103
+Charlotte,USA,Geography,Fury 325,14,14,curve,False,Point,22.000607944,-56.439415585,-81,0.448275862
+Charlotte,USA,Geography,Fury 325,15,15,curve,False,Point,20.452012509,-54.658681575,-81,0.482758621
+Charlotte,USA,Geography,Fury 325,16,16,curve,False,Point,18.852892441,-52.919309062,-81,0.517241379
+Charlotte,USA,Geography,Fury 325,17,17,curve,False,Point,17.208318945,-51.226814024,-81,0.551724138
+Charlotte,USA,Geography,Fury 325,18,18,curve,False,Point,15.523363228,-49.586712444,-81,0.586206897
+Charlotte,USA,Geography,Fury 325,19,19,curve,False,Point,13.803096493,-48.004520300,-81,0.620689655
+Charlotte,USA,Geography,Fury 325,20,20,curve,False,Point,12.052589946,-46.485753575,-81,0.655172414
+Charlotte,USA,Geography,Fury 325,21,21,curve,False,Point,10.276914793,-45.035928247,-81,0.689655172
+Charlotte,USA,Geography,Fury 325,22,22,curve,False,Point,8.481142239,-43.660560298,-81,0.724137931
+Charlotte,USA,Geography,Fury 325,23,23,curve,False,Point,6.670343489,-42.365165709,-81,0.758620690
+Charlotte,USA,Geography,Fury 325,24,24,curve,False,Point,4.849589749,-41.155260459,-81,0.793103448
+Charlotte,USA,Geography,Fury 325,25,25,curve,False,Point,3.023952223,-40.036360529,-81,0.827586207
+Charlotte,USA,Geography,Fury 325,26,26,curve,False,Point,1.198502117,-39.013981900,-81,0.862068966
+Charlotte,USA,Geography,Fury 325,27,27,curve,False,Point,-0.621689363,-38.093640552,-81,0.896551724
+Charlotte,USA,Geography,Fury 325,28,28,curve,False,Point,-2.431551013,-37.280852466,-81,0.931034483
+Charlotte,USA,Geography,Fury 325,29,29,curve,False,Point,-4.226011627,-36.581133622,-81,0.965517241
+Charlotte,USA,Geography,Fury 325,30,30,curve,False,Point,-6,-36,-81,1
+Charlotte,USA,Geography,Fury 325,,31,drop,False,Point,-6,-36,-81,
+Charlotte,USA,Geography,Fury 325,,32,drop,False,Point,-10.909090909,-36,-81,
+Charlotte,USA,Geography,Fury 325,,33,drop,False,Point,-15.818181818,-36,-81,
+Charlotte,USA,Geography,Fury 325,,34,drop,False,Point,-20.727272727,-36,-81,
+Charlotte,USA,Geography,Fury 325,,35,drop,False,Point,-25.636363636,-36,-81,
+Charlotte,USA,Geography,Fury 325,,36,drop,False,Point,-30.545454545,-36,-81,
+Charlotte,USA,Geography,Fury 325,,37,drop,False,Point,-35.454545455,-36,-81,
+Charlotte,USA,Geography,Fury 325,,38,drop,False,Point,-40.363636364,-36,-81,
+Charlotte,USA,Geography,Fury 325,,39,drop,False,Point,-45.272727273,-36,-81,
+Charlotte,USA,Geography,Fury 325,,40,drop,False,Point,-50.181818182,-36,-81,
+Charlotte,USA,Geography,Fury 325,,41,drop,False,Point,-55.090909091,-36,-81,
+Charlotte,USA,Geography,Fury 325,,42,drop,False,Point,-60,-36,-81,
+Nagashima,Japan,Geography,Steel Dragon 2000,1,1,curve,False,Point,32.183459,130.166311,130,0
+Nagashima,Japan,Geography,Steel Dragon 2000,2,2,curve,False,Point,31.734500649,128.573926290,130,0.034482759
+Nagashima,Japan,Geography,Steel Dragon 2000,3,3,curve,False,Point,31.181291578,126.959025392,130,0.068965517
+Nagashima,Japan,Geography,Steel Dragon 2000,4,4,curve,False,Point,30.528528592,125.326303001,130,0.103448276
+Nagashima,Japan,Geography,Steel Dragon 2000,5,5,curve,False,Point,29.780908496,123.680453813,130,0.137931034
+Nagashima,Japan,Geography,Steel Dragon 2000,6,6,curve,False,Point,28.943128095,122.026172525,130,0.172413793
+Nagashima,Japan,Geography,Steel Dragon 2000,7,7,curve,False,Point,28.019884194,120.368153830,130,0.206896552
+Nagashima,Japan,Geography,Steel Dragon 2000,8,8,curve,False,Point,27.015873599,118.711092426,130,0.241379310
+Nagashima,Japan,Geography,Steel Dragon 2000,9,9,curve,False,Point,25.935793114,117.059683007,130,0.275862069
+Nagashima,Japan,Geography,Steel Dragon 2000,10,10,curve,False,Point,24.784339543,115.418620270,130,0.310344828
+Nagashima,Japan,Geography,Steel Dragon 2000,11,11,curve,False,Point,23.566209693,113.792598911,130,0.344827586
+Nagashima,Japan,Geography,Steel Dragon 2000,12,12,curve,False,Point,22.286100368,112.186313624,130,0.379310345
+Nagashima,Japan,Geography,Steel Dragon 2000,13,13,curve,False,Point,20.948708373,110.604459106,130,0.413793103
+Nagashima,Japan,Geography,Steel Dragon 2000,14,14,curve,False,Point,19.558730513,109.051730051,130,0.448275862
+Nagashima,Japan,Geography,Steel Dragon 2000,15,15,curve,False,Point,18.120863593,107.532821157,130,0.482758621
+Nagashima,Japan,Geography,Steel Dragon 2000,16,16,curve,False,Point,16.639804418,106.052427119,130,0.517241379
+Nagashima,Japan,Geography,Steel Dragon 2000,17,17,curve,False,Point,15.120249794,104.615242631,130,0.551724138
+Nagashima,Japan,Geography,Steel Dragon 2000,18,18,curve,False,Point,13.566896524,103.225962391,130,0.586206897
+Nagashima,Japan,Geography,Steel Dragon 2000,19,19,curve,False,Point,11.984441414,101.889281094,130,0.620689655
+Nagashima,Japan,Geography,Steel Dragon 2000,20,20,curve,False,Point,10.377581270,100.609893434,130,0.655172414
+Nagashima,Japan,Geography,Steel Dragon 2000,21,21,curve,False,Point,8.751012895,99.392494109,130,0.689655172
+Nagashima,Japan,Geography,Steel Dragon 2000,22,22,curve,False,Point,7.109433096,98.241777813,130,0.724137931
+Nagashima,Japan,Geography,Steel Dragon 2000,23,23,curve,False,Point,5.457538676,97.162439243,130,0.758620690
+Nagashima,Japan,Geography,Steel Dragon 2000,24,24,curve,False,Point,3.800026442,96.159173094,130,0.793103448
+Nagashima,Japan,Geography,Steel Dragon 2000,25,25,curve,False,Point,2.141593197,95.236674062,130,0.827586207
+Nagashima,Japan,Geography,Steel Dragon 2000,26,26,curve,False,Point,0.486935748,94.399636842,130,0.862068966
+Nagashima,Japan,Geography,Steel Dragon 2000,27,27,curve,False,Point,-1.159249102,93.652756130,130,0.896551724
+Nagashima,Japan,Geography,Steel Dragon 2000,28,28,curve,False,Point,-2.792264546,93.000726622,130,0.931034483
+Nagashima,Japan,Geography,Steel Dragon 2000,29,29,curve,False,Point,-4.407413781,92.448243013,130,0.965517241
+Nagashima,Japan,Geography,Steel Dragon 2000,30,30,curve,False,Point,-6,92,130,1
+Nagashima,Japan,Geography,Steel Dragon 2000,,31,drop,False,Point,-6,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,32,drop,False,Point,-10.909090909,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,33,drop,False,Point,-15.818181818,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,34,drop,False,Point,-20.727272727,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,35,drop,False,Point,-25.636363636,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,36,drop,False,Point,-30.545454545,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,37,drop,False,Point,-35.454545455,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,38,drop,False,Point,-40.363636364,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,39,drop,False,Point,-45.272727273,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,40,drop,False,Point,-50.181818182,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,41,drop,False,Point,-55.090909091,92,130,
+Nagashima,Japan,Geography,Steel Dragon 2000,,42,drop,False,Point,-60,92,130,
+Maple,Canada,Geography,Leviathan,1,1,curve,False,Point,43.8594952,-79.5068973,-80,0
+Maple,Canada,Geography,Leviathan,2,2,curve,False,Point,43.418125296,-77.169074651,-80,0.034482759
+Maple,Canada,Geography,Leviathan,3,3,curve,False,Point,42.830277898,-74.785793127,-80,0.068965517
+Maple,Canada,Geography,Leviathan,4,4,curve,False,Point,42.102086039,-72.364372448,-80,0.103448276
+Maple,Canada,Geography,Leviathan,5,5,curve,False,Point,41.239682748,-69.912132338,-80,0.137931034
+Maple,Canada,Geography,Leviathan,6,6,curve,False,Point,40.249201056,-67.436392516,-80,0.172413793
+Maple,Canada,Geography,Leviathan,7,7,curve,False,Point,39.136773994,-64.944472706,-80,0.206896552
+Maple,Canada,Geography,Leviathan,8,8,curve,False,Point,37.908534592,-62.443692629,-80,0.241379310
+Maple,Canada,Geography,Leviathan,9,9,curve,False,Point,36.570615882,-59.941372006,-80,0.275862069
+Maple,Canada,Geography,Leviathan,10,10,curve,False,Point,35.129150894,-57.444830560,-80,0.310344828
+Maple,Canada,Geography,Leviathan,11,11,curve,False,Point,33.590272658,-54.961388011,-80,0.344827586
+Maple,Canada,Geography,Leviathan,12,12,curve,False,Point,31.960114205,-52.498364082,-80,0.379310345
+Maple,Canada,Geography,Leviathan,13,13,curve,False,Point,30.244808567,-50.063078494,-80,0.413793103
+Maple,Canada,Geography,Leviathan,14,14,curve,False,Point,28.450488773,-47.662850969,-80,0.448275862
+Maple,Canada,Geography,Leviathan,15,15,curve,False,Point,26.583287855,-45.305001228,-80,0.482758621
+Maple,Canada,Geography,Leviathan,16,16,curve,False,Point,24.649338843,-42.996848994,-80,0.517241379
+Maple,Canada,Geography,Leviathan,17,17,curve,False,Point,22.654774767,-40.745713987,-80,0.551724138
+Maple,Canada,Geography,Leviathan,18,18,curve,False,Point,20.605728659,-38.558915930,-80,0.586206897
+Maple,Canada,Geography,Leviathan,19,19,curve,False,Point,18.508333550,-36.443774544,-80,0.620689655
+Maple,Canada,Geography,Leviathan,20,20,curve,False,Point,16.368722469,-34.407609551,-80,0.655172414
+Maple,Canada,Geography,Leviathan,21,21,curve,False,Point,14.193028447,-32.457740673,-80,0.689655172
+Maple,Canada,Geography,Leviathan,22,22,curve,False,Point,11.987384516,-30.601487631,-80,0.724137931
+Maple,Canada,Geography,Leviathan,23,23,curve,False,Point,9.757923706,-28.846170147,-80,0.758620690
+Maple,Canada,Geography,Leviathan,24,24,curve,False,Point,7.510779048,-27.199107942,-80,0.793103448
+Maple,Canada,Geography,Leviathan,25,25,curve,False,Point,5.252083571,-25.667620739,-80,0.827586207
+Maple,Canada,Geography,Leviathan,26,26,curve,False,Point,2.987970308,-24.259028259,-80,0.862068966
+Maple,Canada,Geography,Leviathan,27,27,curve,False,Point,0.724572289,-22.980650223,-80,0.896551724
+Maple,Canada,Geography,Leviathan,28,28,curve,False,Point,-1.531977456,-21.839806353,-80,0.931034483
+Maple,Canada,Geography,Leviathan,29,29,curve,False,Point,-3.775545896,-20.843816372,-80,0.965517241
+Maple,Canada,Geography,Leviathan,30,30,curve,False,Point,-6,-20,-80,1
+Maple,Canada,Geography,Leviathan,,31,drop,False,Point,-6,-20,-80,
+Maple,Canada,Geography,Leviathan,,32,drop,False,Point,-10.909090909,-20,-80,
+Maple,Canada,Geography,Leviathan,,33,drop,False,Point,-15.818181818,-20,-80,
+Maple,Canada,Geography,Leviathan,,34,drop,False,Point,-20.727272727,-20,-80,
+Maple,Canada,Geography,Leviathan,,35,drop,False,Point,-25.636363636,-20,-80,
+Maple,Canada,Geography,Leviathan,,36,drop,False,Point,-30.545454545,-20,-80,
+Maple,Canada,Geography,Leviathan,,37,drop,False,Point,-35.454545455,-20,-80,
+Maple,Canada,Geography,Leviathan,,38,drop,False,Point,-40.363636364,-20,-80,
+Maple,Canada,Geography,Leviathan,,39,drop,False,Point,-45.272727273,-20,-80,
+Maple,Canada,Geography,Leviathan,,40,drop,False,Point,-50.181818182,-20,-80,
+Maple,Canada,Geography,Leviathan,,41,drop,False,Point,-55.090909091,-20,-80,
+Maple,Canada,Geography,Leviathan,,42,drop,False,Point,-60,-20,-80,
+Doswell,USA,Geography,Intimidator 305,1,1,curve,False,Point,37.8601402,-77.4641492,-77,0
+Doswell,USA,Geography,Intimidator 305,2,2,curve,False,Point,37.788263071,-74.843085585,-77,0.034482759
+Doswell,USA,Geography,Intimidator 305,3,3,curve,False,Point,37.564934470,-72.146965658,-77,0.068965517
+Doswell,USA,Geography,Intimidator 305,4,4,curve,False,Point,37.195549467,-69.384825971,-77,0.103448276
+Doswell,USA,Geography,Intimidator 305,5,5,curve,False,Point,36.685503137,-66.565703075,-77,0.137931034
+Doswell,USA,Geography,Intimidator 305,6,6,curve,False,Point,36.040190551,-63.698633521,-77,0.172413793
+Doswell,USA,Geography,Intimidator 305,7,7,curve,False,Point,35.265006782,-60.792653860,-77,0.206896552
+Doswell,USA,Geography,Intimidator 305,8,8,curve,False,Point,34.365346902,-57.856800644,-77,0.241379310
+Doswell,USA,Geography,Intimidator 305,9,9,curve,False,Point,33.346605983,-54.900110423,-77,0.275862069
+Doswell,USA,Geography,Intimidator 305,10,10,curve,False,Point,32.214179098,-51.931619749,-77,0.310344828
+Doswell,USA,Geography,Intimidator 305,11,11,curve,False,Point,30.973461320,-48.960365174,-77,0.344827586
+Doswell,USA,Geography,Intimidator 305,12,12,curve,False,Point,29.629847720,-45.995383248,-77,0.379310345
+Doswell,USA,Geography,Intimidator 305,13,13,curve,False,Point,28.188733371,-43.045710522,-77,0.413793103
+Doswell,USA,Geography,Intimidator 305,14,14,curve,False,Point,26.655513346,-40.120383548,-77,0.448275862
+Doswell,USA,Geography,Intimidator 305,15,15,curve,False,Point,25.035582716,-37.228438877,-77,0.482758621
+Doswell,USA,Geography,Intimidator 305,16,16,curve,False,Point,23.334336555,-34.378913060,-77,0.517241379
+Doswell,USA,Geography,Intimidator 305,17,17,curve,False,Point,21.557169934,-31.580842649,-77,0.551724138
+Doswell,USA,Geography,Intimidator 305,18,18,curve,False,Point,19.709477926,-28.843264195,-77,0.586206897
+Doswell,USA,Geography,Intimidator 305,19,19,curve,False,Point,17.796655604,-26.175214248,-77,0.620689655
+Doswell,USA,Geography,Intimidator 305,20,20,curve,False,Point,15.824098040,-23.585729360,-77,0.655172414
+Doswell,USA,Geography,Intimidator 305,21,21,curve,False,Point,13.797200305,-21.083846083,-77,0.689655172
+Doswell,USA,Geography,Intimidator 305,22,22,curve,False,Point,11.721357473,-18.678600967,-77,0.724137931
+Doswell,USA,Geography,Intimidator 305,23,23,curve,False,Point,9.601964617,-16.379030564,-77,0.758620690
+Doswell,USA,Geography,Intimidator 305,24,24,curve,False,Point,7.444416807,-14.194171425,-77,0.793103448
+Doswell,USA,Geography,Intimidator 305,25,25,curve,False,Point,5.254109118,-12.133060100,-77,0.827586207
+Doswell,USA,Geography,Intimidator 305,26,26,curve,False,Point,3.036436620,-10.204733143,-77,0.862068966
+Doswell,USA,Geography,Intimidator 305,27,27,curve,False,Point,0.796794387,-8.418227103,-77,0.896551724
+Doswell,USA,Geography,Intimidator 305,28,28,curve,False,Point,-1.459422509,-6.782578531,-77,0.931034483
+Doswell,USA,Geography,Intimidator 305,29,29,curve,False,Point,-3.726818995,-5.306823980,-77,0.965517241
+Doswell,USA,Geography,Intimidator 305,30,30,curve,False,Point,-6,-4,-77,1
+Doswell,USA,Geography,Intimidator 305,,31,drop,False,Point,-6,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,32,drop,False,Point,-10.909090909,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,33,drop,False,Point,-15.818181818,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,34,drop,False,Point,-20.727272727,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,35,drop,False,Point,-25.636363636,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,36,drop,False,Point,-30.545454545,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,37,drop,False,Point,-35.454545455,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,38,drop,False,Point,-40.363636364,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,39,drop,False,Point,-45.272727273,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,40,drop,False,Point,-50.181818182,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,41,drop,False,Point,-55.090909091,-4,-77,
+Doswell,USA,Geography,Intimidator 305,,42,drop,False,Point,-60,-4,-77,
+Sandusky,USA,Geography,Millenium Force,1,1,curve,False,Point,41.2951563,-83.1555438,-83,0
+Sandusky,USA,Geography,Millenium Force,2,2,curve,False,Point,40.257860544,-82.041801348,-83,0.034482759
+Sandusky,USA,Geography,Millenium Force,3,3,curve,False,Point,39.125808400,-80.953504959,-83,0.068965517
+Sandusky,USA,Geography,Millenium Force,4,4,curve,False,Point,37.904817471,-79.892518862,-83,0.103448276
+Sandusky,USA,Geography,Millenium Force,5,5,curve,False,Point,36.600705356,-78.860707283,-83,0.137931034
+Sandusky,USA,Geography,Millenium Force,6,6,curve,False,Point,35.219289657,-77.859934448,-83,0.172413793
+Sandusky,USA,Geography,Millenium Force,7,7,curve,False,Point,33.766387974,-76.892064586,-83,0.206896552
+Sandusky,USA,Geography,Millenium Force,8,8,curve,False,Point,32.247817910,-75.958961922,-83,0.241379310
+Sandusky,USA,Geography,Millenium Force,9,9,curve,False,Point,30.669397063,-75.062490684,-83,0.275862069
+Sandusky,USA,Geography,Millenium Force,10,10,curve,False,Point,29.036943037,-74.204515099,-83,0.310344828
+Sandusky,USA,Geography,Millenium Force,11,11,curve,False,Point,27.356273430,-73.386899394,-83,0.344827586
+Sandusky,USA,Geography,Millenium Force,12,12,curve,False,Point,25.633205845,-72.611507795,-83,0.379310345
+Sandusky,USA,Geography,Millenium Force,13,13,curve,False,Point,23.873557882,-71.880204530,-83,0.413793103
+Sandusky,USA,Geography,Millenium Force,14,14,curve,False,Point,22.083147142,-71.194853825,-83,0.448275862
+Sandusky,USA,Geography,Millenium Force,15,15,curve,False,Point,20.267791226,-70.557319909,-83,0.482758621
+Sandusky,USA,Geography,Millenium Force,16,16,curve,False,Point,18.433307735,-69.969467006,-83,0.517241379
+Sandusky,USA,Geography,Millenium Force,17,17,curve,False,Point,16.585514270,-69.433159345,-83,0.551724138
+Sandusky,USA,Geography,Millenium Force,18,18,curve,False,Point,14.730228432,-68.950261153,-83,0.586206897
+Sandusky,USA,Geography,Millenium Force,19,19,curve,False,Point,12.873267821,-68.522636656,-83,0.620689655
+Sandusky,USA,Geography,Millenium Force,20,20,curve,False,Point,11.020450040,-68.152150082,-83,0.655172414
+Sandusky,USA,Geography,Millenium Force,21,21,curve,False,Point,9.177592687,-67.840665656,-83,0.689655172
+Sandusky,USA,Geography,Millenium Force,22,22,curve,False,Point,7.350513366,-67.590047608,-83,0.724137931
+Sandusky,USA,Geography,Millenium Force,23,23,curve,False,Point,5.545029675,-67.402160162,-83,0.758620690
+Sandusky,USA,Geography,Millenium Force,24,24,curve,False,Point,3.766959217,-67.278867547,-83,0.793103448
+Sandusky,USA,Geography,Millenium Force,25,25,curve,False,Point,2.022119592,-67.222033989,-83,0.827586207
+Sandusky,USA,Geography,Millenium Force,26,26,curve,False,Point,0.316328402,-67.233523715,-83,0.862068966
+Sandusky,USA,Geography,Millenium Force,27,27,curve,False,Point,-1.344596754,-67.315200952,-83,0.896551724
+Sandusky,USA,Geography,Millenium Force,28,28,curve,False,Point,-2.954838273,-67.468929927,-83,0.931034483
+Sandusky,USA,Geography,Millenium Force,29,29,curve,False,Point,-4.508578555,-67.696574868,-83,0.965517241
+Sandusky,USA,Geography,Millenium Force,30,30,curve,False,Point,-6,-68,-83,1
+Sandusky,USA,Geography,Millenium Force,,31,drop,False,Point,-6,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,32,drop,False,Point,-10.909090909,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,33,drop,False,Point,-15.818181818,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,34,drop,False,Point,-20.727272727,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,35,drop,False,Point,-25.636363636,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,36,drop,False,Point,-30.545454545,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,37,drop,False,Point,-35.454545455,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,38,drop,False,Point,-40.363636364,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,39,drop,False,Point,-45.272727273,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,40,drop,False,Point,-50.181818182,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,41,drop,False,Point,-55.090909091,-68,-83,
+Sandusky,USA,Geography,Millenium Force,,42,drop,False,Point,-60,-68,-83,
+Mason,USA,Geography,Orion,1,1,curve,False,Point,39.3600586,-84.309939,-84,0
+Mason,USA,Geography,Orion,2,2,curve,False,Point,38.152075226,-83.622061447,-84,0.034482759
+Mason,USA,Geography,Orion,3,3,curve,False,Point,36.868435951,-82.982211488,-84,0.068965517
+Mason,USA,Geography,Orion,4,4,curve,False,Point,35.514720347,-82.390427249,-84,0.103448276
+Mason,USA,Geography,Orion,5,5,curve,False,Point,34.096507984,-81.846746852,-84,0.137931034
+Mason,USA,Geography,Orion,6,6,curve,False,Point,32.619378435,-81.351208423,-84,0.172413793
+Mason,USA,Geography,Orion,7,7,curve,False,Point,31.088911272,-80.903850087,-84,0.206896552
+Mason,USA,Geography,Orion,8,8,curve,False,Point,29.510686066,-80.504709967,-84,0.241379310
+Mason,USA,Geography,Orion,9,9,curve,False,Point,27.890282389,-80.153826188,-84,0.275862069
+Mason,USA,Geography,Orion,10,10,curve,False,Point,26.233279813,-79.851236875,-84,0.310344828
+Mason,USA,Geography,Orion,11,11,curve,False,Point,24.545257910,-79.596980151,-84,0.344827586
+Mason,USA,Geography,Orion,12,12,curve,False,Point,22.831796251,-79.391094142,-84,0.379310345
+Mason,USA,Geography,Orion,13,13,curve,False,Point,21.098474409,-79.233616972,-84,0.413793103
+Mason,USA,Geography,Orion,14,14,curve,False,Point,19.350871954,-79.124586765,-84,0.448275862
+Mason,USA,Geography,Orion,15,15,curve,False,Point,17.594568459,-79.064041645,-84,0.482758621
+Mason,USA,Geography,Orion,16,16,curve,False,Point,15.835143495,-79.052019738,-84,0.517241379
+Mason,USA,Geography,Orion,17,17,curve,False,Point,14.078176635,-79.088559168,-84,0.551724138
+Mason,USA,Geography,Orion,18,18,curve,False,Point,12.329247450,-79.173698058,-84,0.586206897
+Mason,USA,Geography,Orion,19,19,curve,False,Point,10.593935511,-79.307474534,-84,0.620689655
+Mason,USA,Geography,Orion,20,20,curve,False,Point,8.877820391,-79.489926720,-84,0.655172414
+Mason,USA,Geography,Orion,21,21,curve,False,Point,7.186481662,-79.721092740,-84,0.689655172
+Mason,USA,Geography,Orion,22,22,curve,False,Point,5.525498894,-80.001010719,-84,0.724137931
+Mason,USA,Geography,Orion,23,23,curve,False,Point,3.900451660,-80.329718781,-84,0.758620690
+Mason,USA,Geography,Orion,24,24,curve,False,Point,2.316919532,-80.707255051,-84,0.793103448
+Mason,USA,Geography,Orion,25,25,curve,False,Point,0.780482081,-81.133657653,-84,0.827586207
+Mason,USA,Geography,Orion,26,26,curve,False,Point,-0.703281120,-81.608964712,-84,0.862068966
+Mason,USA,Geography,Orion,27,27,curve,False,Point,-2.128790501,-82.133214351,-84,0.896551724
+Mason,USA,Geography,Orion,28,28,curve,False,Point,-3.490466489,-82.706444696,-84,0.931034483
+Mason,USA,Geography,Orion,29,29,curve,False,Point,-4.782729513,-83.328693871,-84,0.965517241
+Mason,USA,Geography,Orion,30,30,curve,False,Point,-6,-84,-84,1
+Mason,USA,Geography,Orion,,31,drop,False,Point,-6,-84,-84,
+Mason,USA,Geography,Orion,,32,drop,False,Point,-10.909090909,-84,-84,
+Mason,USA,Geography,Orion,,33,drop,False,Point,-15.818181818,-84,-84,
+Mason,USA,Geography,Orion,,34,drop,False,Point,-20.727272727,-84,-84,
+Mason,USA,Geography,Orion,,35,drop,False,Point,-25.636363636,-84,-84,
+Mason,USA,Geography,Orion,,36,drop,False,Point,-30.545454545,-84,-84,
+Mason,USA,Geography,Orion,,37,drop,False,Point,-35.454545455,-84,-84,
+Mason,USA,Geography,Orion,,38,drop,False,Point,-40.363636364,-84,-84,
+Mason,USA,Geography,Orion,,39,drop,False,Point,-45.272727273,-84,-84,
+Mason,USA,Geography,Orion,,40,drop,False,Point,-50.181818182,-84,-84,
+Mason,USA,Geography,Orion,,41,drop,False,Point,-55.090909091,-84,-84,
+Mason,USA,Geography,Orion,,42,drop,False,Point,-60,-84,-84,
+Zator,Poland,Geography,Hyperion,1,1,curve,False,Point,49.9963053,19.4376782,19,0
+Zator,Poland,Geography,Hyperion,2,2,curve,False,Point,49.107047082,21.360991324,19,0.034482759
+Zator,Poland,Geography,Hyperion,3,3,curve,False,Point,48.081394303,23.291736915,19,0.068965517
+Zator,Poland,Geography,Hyperion,4,4,curve,False,Point,46.926234859,25.224925555,19,0.103448276
+Zator,Poland,Geography,Hyperion,5,5,curve,False,Point,45.648456647,27.155567823,19,0.137931034
+Zator,Poland,Geography,Hyperion,6,6,curve,False,Point,44.254947564,29.078674298,19,0.172413793
+Zator,Poland,Geography,Hyperion,7,7,curve,False,Point,42.752595506,30.989255562,19,0.206896552
+Zator,Poland,Geography,Hyperion,8,8,curve,False,Point,41.148288371,32.882322193,19,0.241379310
+Zator,Poland,Geography,Hyperion,9,9,curve,False,Point,39.448914056,34.752884773,19,0.275862069
+Zator,Poland,Geography,Hyperion,10,10,curve,False,Point,37.661360457,36.595953880,19,0.310344828
+Zator,Poland,Geography,Hyperion,11,11,curve,False,Point,35.792515470,38.406540095,19,0.344827586
+Zator,Poland,Geography,Hyperion,12,12,curve,False,Point,33.849266994,40.179653998,19,0.379310345
+Zator,Poland,Geography,Hyperion,13,13,curve,False,Point,31.838502924,41.910306168,19,0.413793103
+Zator,Poland,Geography,Hyperion,14,14,curve,False,Point,29.767111158,43.593507186,19,0.448275862
+Zator,Poland,Geography,Hyperion,15,15,curve,False,Point,27.641979592,45.224267632,19,0.482758621
+Zator,Poland,Geography,Hyperion,16,16,curve,False,Point,25.469996124,46.797598085,19,0.517241379
+Zator,Poland,Geography,Hyperion,17,17,curve,False,Point,23.258048649,48.308509126,19,0.551724138
+Zator,Poland,Geography,Hyperion,18,18,curve,False,Point,21.013025066,49.752011334,19,0.586206897
+Zator,Poland,Geography,Hyperion,19,19,curve,False,Point,18.741813270,51.123115289,19,0.620689655
+Zator,Poland,Geography,Hyperion,20,20,curve,False,Point,16.451301159,52.416831572,19,0.655172414
+Zator,Poland,Geography,Hyperion,21,21,curve,False,Point,14.148376629,53.628170763,19,0.689655172
+Zator,Poland,Geography,Hyperion,22,22,curve,False,Point,11.839927577,54.752143440,19,0.724137931
+Zator,Poland,Geography,Hyperion,23,23,curve,False,Point,9.532841900,55.783760185,19,0.758620690
+Zator,Poland,Geography,Hyperion,24,24,curve,False,Point,7.234007496,56.718031578,19,0.793103448
+Zator,Poland,Geography,Hyperion,25,25,curve,False,Point,4.950312260,57.549968197,19,0.827586207
+Zator,Poland,Geography,Hyperion,26,26,curve,False,Point,2.688644089,58.274580623,19,0.862068966
+Zator,Poland,Geography,Hyperion,27,27,curve,False,Point,0.455890881,58.886879437,19,0.896551724
+Zator,Poland,Geography,Hyperion,28,28,curve,False,Point,-1.741059467,59.381875218,19,0.931034483
+Zator,Poland,Geography,Hyperion,29,29,curve,False,Point,-3.895319060,59.754578545,19,0.965517241
+Zator,Poland,Geography,Hyperion,30,30,curve,False,Point,-6,60,19,1
+Zator,Poland,Geography,Hyperion,,31,drop,False,Point,-6,60,19,
+Zator,Poland,Geography,Hyperion,,32,drop,False,Point,-10.909090909,60,19,
+Zator,Poland,Geography,Hyperion,,33,drop,False,Point,-15.818181818,60,19,
+Zator,Poland,Geography,Hyperion,,34,drop,False,Point,-20.727272727,60,19,
+Xinjian,China,Geography,Coaster Through the Clouds,1,1,curve,False,Point,28.6958362,115.8090938,116,0
+Xinjian,China,Geography,Coaster Through the Clouds,2,2,curve,False,Point,28.364726178,114.225044118,116,0.034482759
+Xinjian,China,Geography,Coaster Through the Clouds,3,3,curve,False,Point,27.933398898,112.612017971,116,0.068965517
+Xinjian,China,Geography,Coaster Through the Clouds,4,4,curve,False,Point,27.406122164,110.974912130,116,0.103448276
+Xinjian,China,Geography,Coaster Through the Clouds,5,5,curve,False,Point,26.787163784,109.318623361,116,0.137931034
+Xinjian,China,Geography,Coaster Through the Clouds,6,6,curve,False,Point,26.080791561,107.648048433,116,0.172413793
+Xinjian,China,Geography,Coaster Through the Clouds,7,7,curve,False,Point,25.291273302,105.968084115,116,0.206896552
+Xinjian,China,Geography,Coaster Through the Clouds,8,8,curve,False,Point,24.422876813,104.283627174,116,0.241379310
+Xinjian,China,Geography,Coaster Through the Clouds,9,9,curve,False,Point,23.479869898,102.599574379,116,0.275862069
+Xinjian,China,Geography,Coaster Through the Clouds,10,10,curve,False,Point,22.466520363,100.920822498,116,0.310344828
+Xinjian,China,Geography,Coaster Through the Clouds,11,11,curve,False,Point,21.387096014,99.252268300,116,0.344827586
+Xinjian,China,Geography,Coaster Through the Clouds,12,12,curve,False,Point,20.245864656,97.598808553,116,0.379310345
+Xinjian,China,Geography,Coaster Through the Clouds,13,13,curve,False,Point,19.047094095,95.965340024,116,0.413793103
+Xinjian,China,Geography,Coaster Through the Clouds,14,14,curve,False,Point,17.795052137,94.356759483,116,0.448275862
+Xinjian,China,Geography,Coaster Through the Clouds,15,15,curve,False,Point,16.494006586,92.777963697,116,0.482758621
+Xinjian,China,Geography,Coaster Through the Clouds,16,16,curve,False,Point,15.148225248,91.233849435,116,0.517241379
+Xinjian,China,Geography,Coaster Through the Clouds,17,17,curve,False,Point,13.761975929,89.729313465,116,0.551724138
+Xinjian,China,Geography,Coaster Through the Clouds,18,18,curve,False,Point,12.339526435,88.269252556,116,0.586206897
+Xinjian,China,Geography,Coaster Through the Clouds,19,19,curve,False,Point,10.885144570,86.858563475,116,0.620689655
+Xinjian,China,Geography,Coaster Through the Clouds,20,20,curve,False,Point,9.403098140,85.502142991,116,0.655172414
+Xinjian,China,Geography,Coaster Through the Clouds,21,21,curve,False,Point,7.897654952,84.204887872,116,0.689655172
+Xinjian,China,Geography,Coaster Through the Clouds,22,22,curve,False,Point,6.373082809,82.971694887,116,0.724137931
+Xinjian,China,Geography,Coaster Through the Clouds,23,23,curve,False,Point,4.833649519,81.807460803,116,0.758620690
+Xinjian,China,Geography,Coaster Through the Clouds,24,24,curve,False,Point,3.283622886,80.717082389,116,0.793103448
+Xinjian,China,Geography,Coaster Through the Clouds,25,25,curve,False,Point,1.727270715,79.705456414,116,0.827586207
+Xinjian,China,Geography,Coaster Through the Clouds,26,26,curve,False,Point,0.168860813,78.777479645,116,0.862068966
+Xinjian,China,Geography,Coaster Through the Clouds,27,27,curve,False,Point,-1.387339015,77.938048851,116,0.896551724
+Xinjian,China,Geography,Coaster Through the Clouds,28,28,curve,False,Point,-2.937060963,77.192060800,116,0.931034483
+Xinjian,China,Geography,Coaster Through the Clouds,29,29,curve,False,Point,-4.476037227,76.544412260,116,0.965517241
+Xinjian,China,Geography,Coaster Through the Clouds,30,30,curve,False,Point,-6,76,116,1
+Salou,Spain,Geography,Shambhala,1,1,curve,False,Point,41.0768193,1.1440411,1,0
+Salou,Spain,Geography,Shambhala,2,2,curve,False,Point,40.460372590,2.995037655,1,0.034482759
+Salou,Spain,Geography,Shambhala,3,3,curve,False,Point,39.719888335,4.866820685,1,0.068965517
+Salou,Spain,Geography,Shambhala,4,4,curve,False,Point,38.861157277,6.754118639,1,0.103448276
+Salou,Spain,Geography,Shambhala,5,5,curve,False,Point,37.889970162,8.651659965,1,0.137931034
+Salou,Spain,Geography,Shambhala,6,6,curve,False,Point,36.812117733,10.554173111,1,0.172413793
+Salou,Spain,Geography,Shambhala,7,7,curve,False,Point,35.633390734,12.456386526,1,0.206896552
+Salou,Spain,Geography,Shambhala,8,8,curve,False,Point,34.359579910,14.353028657,1,0.241379310
+Salou,Spain,Geography,Shambhala,9,9,curve,False,Point,32.996476005,16.238827953,1,0.275862069
+Salou,Spain,Geography,Shambhala,10,10,curve,False,Point,31.549869762,18.108512862,1,0.310344828
+Salou,Spain,Geography,Shambhala,11,11,curve,False,Point,30.025551927,19.956811832,1,0.344827586
+Salou,Spain,Geography,Shambhala,12,12,curve,False,Point,28.429313242,21.778453311,1,0.379310345
+Salou,Spain,Geography,Shambhala,13,13,curve,False,Point,26.766944452,23.568165748,1,0.413793103
+Salou,Spain,Geography,Shambhala,14,14,curve,False,Point,25.044236301,25.320677591,1,0.448275862
+Salou,Spain,Geography,Shambhala,15,15,curve,False,Point,23.266979534,27.030717287,1,0.482758621
+Salou,Spain,Geography,Shambhala,16,16,curve,False,Point,21.440964894,28.693013286,1,0.517241379
+Salou,Spain,Geography,Shambhala,17,17,curve,False,Point,19.571983125,30.302294036,1,0.551724138
+Salou,Spain,Geography,Shambhala,18,18,curve,False,Point,17.665824972,31.853287984,1,0.586206897
+Salou,Spain,Geography,Shambhala,19,19,curve,False,Point,15.728281178,33.340723579,1,0.620689655
+Salou,Spain,Geography,Shambhala,20,20,curve,False,Point,13.765142489,34.759329269,1,0.655172414
+Salou,Spain,Geography,Shambhala,21,21,curve,False,Point,11.782199647,36.103833502,1,0.689655172
+Salou,Spain,Geography,Shambhala,22,22,curve,False,Point,9.785243397,37.368964726,1,0.724137931
+Salou,Spain,Geography,Shambhala,23,23,curve,False,Point,7.780064483,38.549451391,1,0.758620690
+Salou,Spain,Geography,Shambhala,24,24,curve,False,Point,5.772453649,39.640021943,1,0.793103448
+Salou,Spain,Geography,Shambhala,25,25,curve,False,Point,3.768201640,40.635404831,1,0.827586207
+Salou,Spain,Geography,Shambhala,26,26,curve,False,Point,1.773099199,41.530328503,1,0.862068966
+Salou,Spain,Geography,Shambhala,27,27,curve,False,Point,-0.207062930,42.319521408,1,0.896551724
+Salou,Spain,Geography,Shambhala,28,28,curve,False,Point,-2.166494002,42.997711994,1,0.931034483
+Salou,Spain,Geography,Shambhala,29,29,curve,False,Point,-4.099403273,43.559628708,1,0.965517241
+Salou,Spain,Geography,Shambhala,30,30,curve,False,Point,-6,44,1,1
+Xinjian,China,Geography,Coaster Through the Clouds,,31,drop,False,Point,-6,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,32,drop,False,Point,-10.909090909,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,33,drop,False,Point,-15.818181818,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,34,drop,False,Point,-20.727272727,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,35,drop,False,Point,-25.636363636,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,36,drop,False,Point,-30.545454545,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,37,drop,False,Point,-35.454545455,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,38,drop,False,Point,-40.363636364,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,39,drop,False,Point,-45.272727273,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,40,drop,False,Point,-50.181818182,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,41,drop,False,Point,-55.090909091,76,116,
+Xinjian,China,Geography,Coaster Through the Clouds,,42,drop,False,Point,-60,76,116,
+Zator,Poland,Geography,Hyperion,,35,drop,False,Point,-25.636363636,60,19,
+Zator,Poland,Geography,Hyperion,,36,drop,False,Point,-30.545454545,60,19,
+Zator,Poland,Geography,Hyperion,,37,drop,False,Point,-35.454545455,60,19,
+Zator,Poland,Geography,Hyperion,,38,drop,False,Point,-40.363636364,60,19,
+Zator,Poland,Geography,Hyperion,,39,drop,False,Point,-45.272727273,60,19,
+Zator,Poland,Geography,Hyperion,,40,drop,False,Point,-50.181818182,60,19,
+Zator,Poland,Geography,Hyperion,,41,drop,False,Point,-55.090909091,60,19,
+Zator,Poland,Geography,Hyperion,,42,drop,False,Point,-60,60,19,
+Salou,Spain,Geography,Shambhala,,31,drop,False,Point,-6,44,1,
+Salou,Spain,Geography,Shambhala,,32,drop,False,Point,-10.909090909,44,1,
+Salou,Spain,Geography,Shambhala,,33,drop,False,Point,-15.818181818,44,1,
+Salou,Spain,Geography,Shambhala,,34,drop,False,Point,-20.727272727,44,1,
+Salou,Spain,Geography,Shambhala,,35,drop,False,Point,-25.636363636,44,1,
+Salou,Spain,Geography,Shambhala,,36,drop,False,Point,-30.545454545,44,1,
+Salou,Spain,Geography,Shambhala,,37,drop,False,Point,-35.454545455,44,1,
+Salou,Spain,Geography,Shambhala,,38,drop,False,Point,-40.363636364,44,1,
+Salou,Spain,Geography,Shambhala,,39,drop,False,Point,-45.272727273,44,1,
+Salou,Spain,Geography,Shambhala,,40,drop,False,Point,-50.181818182,44,1,
+Salou,Spain,Geography,Shambhala,,41,drop,False,Point,-55.090909091,44,1,
+Salou,Spain,Geography,Shambhala,,42,drop,False,Point,-60,44,1,
